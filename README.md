@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi, I'm Meghnath 👋
+Microsoft Security Architect Journey
+Mission Security Evangelist 64
 
-<!--
-**manjhimeghnath/manjhimeghnath** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Current Certifications
+✅ SC-900
 
-Here are some ideas to get you started:
+In Progress
+🔄 SC-300 🔄 SC-200 🔄 SC-400 🔄 SC-100
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Areas of Expertise
+Identity & Access Management
+Zero Trust Architecture
+Microsoft Entra ID
+Microsoft Sentinel
+Microsoft Purview
+Security Operations
+Cloud Security
+Current Goal
+Become a Microsoft Security Architect and Security Evangelist.
