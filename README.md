@@ -68,3 +68,15 @@ Become a Microsoft Security Architect and Security Evangelist.
 | **Veille Cyberland** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [veillecyberland.wordpress.com](https://veillecyberland.wordpress.com/) | [`/feed/`](https://veillecyberland.wordpress.com/feed/) |
 | **How2Cyber** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [how2cyber.org](https://www.how2cyber.org/veille-cyber) | [`/feed`](https://www.how2cyber.org/feed) |
 | **NoLimitSecu Podcast** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [nolimitsecu.fr](https://nolimitsecu.fr/) | [`/feed/podcast/`](https://nolimitsecu.fr/feed/podcast/) |
+
+## ![Microsoft](https://img.shields.io/badge/Microsoft-0078D4?style=for-the-badge&logo=microsoft&logoColor=white)
+
+| Source | Language | Overview | Website | RSS Feed |
+| :--- | :---: | :--- | :--- | :--- |
+| **Microsoft Security Blog** | ![EN](https://img.shields.io/badge/EN-0078D4?style=flat-square) | Your source for the latest in cybersecurity, threat intelligence, and defense strategies. | [microsoft.com/security/blog](https://www.microsoft.com/security/blog/) | [`/security/blog/feed/`](https://www.microsoft.com/en-us/security/blog/feed/) |
+| **Microsoft Security Response Center (MSRC)** | ![EN](https://img.shields.io/badge/EN-0078D4?style=flat-square) | Central hub for vulnerability reporting, security updates, coordinated response, and Bug Bounty Programs for Researchers, Customers, and Defenders. | [microsoft.com/en-us/msrc](https://www.microsoft.com/en-us/msrc) | [`/update-guide/rss`](https://api.msrc.microsoft.com/update-guide/rss) |
+| **Microsoft Research** | ![EN](https://img.shields.io/badge/EN-0078D4?style=flat-square) | Research shaping the future of AI, fundamental computer science, and emerging technologies. | [microsoft.com/en-us/research](https://www.microsoft.com/en-us/research/) | [`/research/feed/`](https://www.microsoft.com/en-us/research/feed/) |
+
+
+
+
