@@ -22,41 +22,49 @@ Become a Microsoft Security Architect and Security Evangelist.
 
 ## Official & Government
 
-* [CISA KEV Catalog](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) — [Feed](https://www.cisa.gov/cybersecurity-advisories/known-exploited-vulnerabilities.json)
-* [CISA Advisories](https://www.cisa.gov/news-events/cybersecurity-advisories) — [Feed](https://www.cisa.gov/cybersecurity-advisories/all.xml)
-* [CERT-FR Alertes](https://cert.cyber.gouv.fr/) — [Feed](https://cert.cyber.gouv.fr/feed/)
-* [ANSSI Actualites](https://cyber.gouv.fr/) — [Feed](https://cyber.gouv.fr/feed)
-* [ENISA News](https://www.enisa.europa.eu/) — [Feed](https://www.enisa.europa.eu/rss)
-* [NIST Cybersecurity](https://www.nist.gov/cybersecurity) — [Feed](https://www.nist.gov/cybersecurity/rss.xml)
+| Source | Language | Website | RSS / JSON Feed |
+| :--- | :---: | :--- | :--- |
+| **CISA KEV Catalog** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | [`known-exploited-vulnerabilities.json`](https://www.cisa.gov/cybersecurity-advisories/known-exploited-vulnerabilities.json) |
+| **CISA Advisories** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [cisa.gov](https://www.cisa.gov/news-events/cybersecurity-advisories) | [`all.xml`](https://www.cisa.gov/cybersecurity-advisories/all.xml) |
+| **CERT-FR Alertes** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [cert.cyber.gouv.fr](https://cert.cyber.gouv.fr/) | [`/feed/`](https://cert.cyber.gouv.fr/feed/) |
+| **ANSSI Actualites** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [cyber.gouv.fr](https://cyber.gouv.fr/) | [`/feed`](https://cyber.gouv.fr/feed) |
+| **ENISA News** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [enisa.europa.eu](https://www.enisa.europa.eu/) | [`/rss`](https://www.enisa.europa.eu/rss) |
+| **NIST Cybersecurity** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [nist.gov](https://www.nist.gov/cybersecurity) | [`rss.xml`](https://www.nist.gov/cybersecurity/rss.xml) |
 
 ## News Sites
 
-* [The Hacker News](https://thehackernews.com/) — [Feed](https://feeds.feedburner.com/TheHackersNews)
-* [BleepingComputer](https://www.bleepingcomputer.com/) — [Feed](https://www.bleepingcomputer.com/feed/)
-* [Krebs on Security](https://krebsonsecurity.com/) — [Feed](https://krebsonsecurity.com/feed/)
-* [The Record](https://therecord.media/) — [Feed](https://therecord.media/feed)
-* [CyberScoop](https://cyberscoop.com/) — [Feed](https://cyberscoop.com/feed/)
-* [Dark Reading](https://www.darkreading.com/) — [Feed](https://www.darkreading.com/rss.xml)
-* [SecurityWeek](https://www.securityweek.com/) — [Feed](https://www.securityweek.com/feed/)
-* [Infosecurity Magazine](https://www.infosecurity-magazine.com/) — [Feed](https://www.infosecurity-magazine.com/rss/news/)
-* [ZATAZ (FR)](https://www.zataz.com/) — [Feed](https://www.zataz.com/feed/)
-* [LeMagIT (FR)](https://www.lemagit.fr/) — [Feed](https://www.lemagit.fr/rss/ContentSyndication.xml)
-* [IT-Connect (FR)](https://www.it-connect.fr/) — [Feed](https://www.it-connect.fr/feed/)
+| Source | Language | Website | RSS Feed |
+| :--- | :---: | :--- | :--- |
+| **The Hacker News** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [thehackernews.com](https://thehackernews.com/) | [`TheHackersNews`](https://feeds.feedburner.com/TheHackersNews) |
+| **BleepingComputer** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [bleepingcomputer.com](https://www.bleepingcomputer.com/) | [`/feed/`](https://www.bleepingcomputer.com/feed/) |
+| **Krebs on Security** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [krebsonsecurity.com](https://krebsonsecurity.com/) | [`/feed/`](https://krebsonsecurity.com/feed/) |
+| **The Record** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [therecord.media](https://therecord.media/) | [`/feed`](https://therecord.media/feed) |
+| **CyberScoop** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [cyberscoop.com](https://cyberscoop.com/) | [`/feed/`](https://cyberscoop.com/feed/) |
+| **Dark Reading** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [darkreading.com](https://www.darkreading.com/) | [`rss.xml`](https://www.darkreading.com/rss.xml) |
+| **SecurityWeek** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [securityweek.com](https://www.securityweek.com/) | [`/feed/`](https://www.securityweek.com/feed/) |
+| **Infosecurity Magazine** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [infosecurity-magazine.com](https://www.infosecurity-magazine.com/) | [`/rss/news/`](https://www.infosecurity-magazine.com/rss/news/) |
+| **ZATAZ** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [zataz.com](https://www.zataz.com/) | [`/feed/`](https://www.zataz.com/feed/) |
+| **LeMagIT** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [lemagit.fr](https://www.lemagit.fr/) | [`ContentSyndication.xml`](https://www.lemagit.fr/rss/ContentSyndication.xml) |
+| **IT-Connect** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [it-connect.fr](https://www.it-connect.fr/) | [`/feed/`](https://www.it-connect.fr/feed/) |
 
 ## Blogs & Research
 
-* [Schneier on Security](https://www.schneier.com/) — [Feed](https://www.schneier.com/feed/)
-* [Daniel Miessler](https://danielmiessler.com/) — [Feed](https://danielmiessler.com/feed/)
-* [Troy Hunt](https://www.troyhunt.com/) — [Feed](https://www.troyhunt.com/rss/)
-* [SANS Internet Storm Center](https://isc.sans.edu/) — [Feed](https://isc.sans.edu/rssfeed.xml)
-* [PortSwigger Daily Swig](https://portswigger.net/daily-swig) — [Feed](https://portswigger.net/daily-swig/rss)
-* [Google Project Zero](https://googleprojectzero.blogspot.com/) — [Feed](https://googleprojectzero.blogspot.com/feeds/posts/default)
-* [Microsoft Security Blog](https://www.microsoft.com/en-us/security/blog/) — [Feed](https://www.microsoft.com/en-us/security/blog/feed/)
-* [MSRC Blog](https://msrc.microsoft.com/blog/) — [Feed](https://msrc.microsoft.com/blog/rss)
+| Source | Language | Website | RSS Feed |
+| :--- | :---: | :--- | :--- |
+| **Schneier on Security** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [schneier.com](https://www.schneier.com/) | [`/feed/`](https://www.schneier.com/feed/) |
+| **Daniel Miessler** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [danielmiessler.com](https://danielmiessler.com/) | [`/feed/`](https://danielmiessler.com/feed/) |
+| **Troy Hunt** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [troyhunt.com](https://www.troyhunt.com/) | [`/rss/`](https://www.troyhunt.com/rss/) |
+| **SANS Internet Storm Center** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [isc.sans.edu](https://isc.sans.edu/) | [`rssfeed.xml`](https://isc.sans.edu/rssfeed.xml) |
+| **PortSwigger Daily Swig** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [portswigger.net](https://portswigger.net/daily-swig) | [`/rss`](https://portswigger.net/daily-swig/rss) |
+| **Google Project Zero** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [googleprojectzero.blogspot.com](https://googleprojectzero.blogspot.com/) | [`posts/default`](https://googleprojectzero.blogspot.com/feeds/posts/default) |
+| **Microsoft Security Blog** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [microsoft.com/security/blog](https://www.microsoft.com/en-us/security/blog/) | [`/feed/`](https://www.microsoft.com/en-us/security/blog/feed/) |
+| **MSRC Blog** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [msrc.microsoft.com/blog](https://msrc.microsoft.com/blog/) | [`/rss`](https://msrc.microsoft.com/blog/rss) |
 
 ## French Veille
 
-* [Cyberpresso (FR)](https://cyberpresso.com/) — [Feed](https://cyberpresso.com/feed)
-* [Veille Cyberland (FR)](https://veillecyberland.wordpress.com/) — [Feed](https://veillecyberland.wordpress.com/feed/)
-* [How2Cyber (FR)](https://www.how2cyber.org/veille-cyber) — [Feed](https://www.how2cyber.org/feed)
-* [NoLimitSecu Podcast (FR)](https://nolimitsecu.fr/) — [Feed](https://nolimitsecu.fr/feed/podcast/)
+| Source | Language | Website | RSS Feed |
+| :--- | :---: | :--- | :--- |
+| **Cyberpresso** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [cyberpresso.com](https://cyberpresso.com/) | [`/feed`](https://cyberpresso.com/feed) |
+| **Veille Cyberland** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [veillecyberland.wordpress.com](https://veillecyberland.wordpress.com/) | [`/feed/`](https://veillecyberland.wordpress.com/feed/) |
+| **How2Cyber** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [how2cyber.org](https://www.how2cyber.org/veille-cyber) | [`/feed`](https://www.how2cyber.org/feed) |
+| **NoLimitSecu Podcast** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [nolimitsecu.fr](https://nolimitsecu.fr/) | [`/feed/podcast/`](https://nolimitsecu.fr/feed/podcast/) |
