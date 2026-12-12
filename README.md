@@ -6,7 +6,7 @@ Current Certifications
 ✅ SC-900
 
 In Progress
-🔄 SC-300 🔄 SC-200 🔄 SC-400 🔄 SC-100
+🔄 SC-300 🔄 SC-200 🔄 SC-401 🔄 SC-100
 
 Areas of Expertise
 Identity & Access Management
