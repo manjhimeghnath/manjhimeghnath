@@ -1,5 +1,6 @@
-### Live Cybersecurity Threat Intelligence
+# 🚨 Live Cybersecurity Threat Intelligence
 <!-- CYBER-NEWS:START -->
+<!-- CYBER-NEWS:END -->
 ![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
 
 | Source | Headline |
