@@ -24,26 +24,52 @@
 
 
 
-Hi, I'm Meghnath 👋
-Microsoft Security Architect Journey
-Mission Security Evangelist 64
+<div align="center">
 
-Current Certifications
-✅ SC-900
+# Hi, I'm Meghnath 👋
 
-In Progress
-🔄 SC-300 🔄 SC-200 🔄 SC-401 🔄 SC-100
+### 🛡️ Cybersecurity Evangelist • Aspiring Microsoft Security Architect • **Mission Security Evangelist 64**
 
-Areas of Expertise
-Identity & Access Management
-Zero Trust Architecture
-Microsoft Entra ID
-Microsoft Sentinel
-Microsoft Purview
-Security Operations
-Cloud Security
-Current Goal
-Become a Microsoft Security Architect and Security Evangelist.
+[![Mission](https://img.shields.io/badge/Mission-Security%20Evangelist%2064-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](#current-goal)
+[![Focus](https://img.shields.io/badge/Architecture-Zero%20Trust%20%26%20IAM-0EA5E9?style=for-the-badge&logo=shield&logoColor=white)](#areas-of-expertise)
+[![Status](https://img.shields.io/badge/Track-SC--100%20%7C%20SC--200%20%7C%20SC--300%20%7C%20SC--401-7C3AED?style=for-the-badge)](#certification-roadmap)
+
+</div>
+
+---
+
+## 🎯 Current Goal
+> **Become a Microsoft Security Architect and Security Evangelist**—translating complex Zero Trust, identity, threat detection, and data governance strategies into clear architectures, hands-on labs, and practical guidance for security teams and builders.
+
+---
+
+## 🏆 Certification Roadmap
+
+| Status | Exam | Focus Area |
+| :---: | :---: | :--- |
+| ✅ **Earned** | **SC-900** | Security, Compliance, and Identity Fundamentals |
+| 🔄 **In Progress** | **SC-300** | Identity and Access Administrator |
+| 🔄 **In Progress** | **SC-200** | Security Operations Analyst |
+| 🔄 **In Progress** | **SC-401** | Information Security & Compliance |
+| 🔄 **In Progress** | **SC-100** | Cybersecurity Architect |
+
+---
+
+## ⚡ Areas of Expertise
+
+* 🔐 **Identity & Access Management (IAM):** Least-privilege access, lifecycle governance, conditional access, and resilient identity controls.
+* 🛡️ **Zero Trust Architecture:** *"Never trust, always verify"*—explicit verification, least privilege, and assumed-breach resilience across identities, devices, apps, and networks.
+* 🪪 **Microsoft Entra ID:** Identity protection, access governance, federation, and conditional access enforcement.
+* 📡 **Microsoft Sentinel:** Cloud-native SIEM & SOAR, threat detection engineering, log analytics, and incident investigation.
+* 🗂️ **Microsoft Purview:** Data discovery, classification, sensitivity labeling, insider risk, and compliance governance.
+* 🚨 **Security Operations (SecOps):** Threat hunting, alert triage, automated response playbooks, and continuous detection tuning.
+* ☁️ **Cloud Security:** Securing hybrid and cloud workloads, posture management, and defense-in-depth controls.
+
+---
+
+## 🚨 Live Cybersecurity Threat Intelligence
+<!-- CYBER-NEWS:START -->
+<!-- CYBER-NEWS:END -->
 # Cybersecurity Feeds EN/FR 2026
 
 ## Official & Government
