@@ -1,0 +1,34 @@
+name: Update Cybersecurity Threat Feed
+
+on:
+  schedule:
+    - cron: "0 */3 * * *"  # Runs every 3 hours
+  workflow_dispatch:       # Lets you trigger manually
+
+permissions:
+  contents: write
+
+jobs:
+  update-feed:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install feedparser
+        run: pip install feedparser
+
+      - name: Fetch feeds and generate SVG + README
+        run: python scripts/fetch_news.py
+
+      - name: Commit and push updates
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add cyber-ticker.svg README.md
+          git diff --quiet && git diff --staged --quiet || (git commit -m "chore: update live cybersec news feed" && git push)
