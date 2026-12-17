@@ -1,5 +1,21 @@
 ### Live Cybersecurity Threat Intelligence
 <!-- CYBER-NEWS:START -->
+![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
+
+| Source | Headline |
+| :--- | :--- |
+| **BleepingComputer** | [Germany sends Android device alerts to Keenadu malware victims](https://www.bleepingcomputer.com/news/security/germany-sends-android-device-alerts-to-keenadu-malware-victims/) |
+| **ZATAZ** | [Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics](https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/) |
+| **BleepingComputer** | [PHP fixes two critical RCE flaws in Apache mod_php](https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/) |
+| **ZATAZ** | [NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback](https://www.zataz.com/nis2-victimes-cyberattaques/) |
+| **MSRC** | [CVE-2026-109500 Microsoft Office Word Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-109500) |
+| **MSRC** | [CVE-2026-110054 Microsoft Office Word Remote Code Execution Vulnerability](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-110054) |
+| **The Hacker News** | [PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module](https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html) |
+| **The Hacker News** | [AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment](https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html) |
+| **SecurityWeek** | [Redis Development Systems Hacked, Customer Data Exposed](https://www.securityweek.com/redis-development-systems-hacked-customer-data-exposed/) |
+| **SecurityWeek** | [US Justice Department Reportedly Hacked via NemesIIS Vulnerability](https://www.securityweek.com/us-justice-department-reportedly-hacked-via-nemesiis-vulnerability/) |
+
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-17 18:12 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
