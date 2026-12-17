@@ -67,11 +67,7 @@
 * ☁️ **Cloud Security:** Securing hybrid and cloud workloads, posture management, and defense-in-depth controls.
 
 ---
-
-## 🚨 Live Cybersecurity Threat Intelligence
-<!-- CYBER-NEWS:START -->
-<!-- CYBER-NEWS:END -->
-# Cybersecurity Feeds EN/FR 2026
+# 🚨 Cybersecurity Feeds EN/FR
 
 ## Official & Government
 
