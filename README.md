@@ -4,18 +4,18 @@
 
 | Source | Headline |
 | :--- | :--- |
+| **BleepingComputer** | [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/) |
+| **BleepingComputer** | [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/) |
+| **Dark Reading** | [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
+| **The Hacker News** | [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) |
+| **The Hacker News** | [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) |
 | **Microsoft Security** | [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) |
 | **Microsoft Security** | [MDASH helps teams strengthen cryptography in source code](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/) |
 | **ZATAZ** | [Booking.com : alerte sur les données d’identité](https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/) |
 | **ZATAZ** | [Alerte ZATAZ : attention à la fausse mise à jour Ledger](https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/) |
-| **BleepingComputer** | [Chatbots Are Your Frontline and Your Biggest Risk](https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/) |
 | **Dark Reading** | [Time to Ownership Is Your Largest Hidden Delay in Reducing Risk](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk) |
-| **SecurityWeek** | [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) |
-| **SecurityWeek** | [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/) |
-| **Dark Reading** | [Amid Increasing Attacks, Small Businesses Need More Government Support](https://www.darkreading.com/cybersecurity-operations/increasing-attacks-small-businesses-government-support) |
-| **The Hacker News** | [Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft](https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-18 17:35 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-18 21:47 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
