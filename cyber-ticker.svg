@@ -37,43 +37,43 @@
   <!-- Rotating Headlines -->
   
         <g class="slide" style="animation-delay: 0s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[BLEEPINGCOMPUTER]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">SonicWall warns of critical SMA1000 flaw targeted in attacks</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[MICROSOFT SECURITY]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Accelerating the transition to stronger cryptography</text>
         </g>
         <g class="slide" style="animation-delay: 4s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SECURITYWEEK]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Barracuda Warns of Third Exploited ESG Vulnerability Since November</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[MICROSOFT SECURITY]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">MDASH helps teams strengthen cryptography in source code</text>
         </g>
         <g class="slide" style="animation-delay: 8s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SECURITYWEEK]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">SonicWall Fixes SMA 1000 Flaw After Suspected Attacks</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[ZATAZ]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Booking.com : alerte sur les données d’identité</text>
         </g>
         <g class="slide" style="animation-delay: 12s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[ZATAZ]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Alerte ZATAZ : attention à la fausse mise à jour Ledger</text>
         </g>
         <g class="slide" style="animation-delay: 16s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[BLEEPINGCOMPUTER]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">1Password links November security breach to fake job interview</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Chatbots Are Your Frontline and Your Biggest Risk</text>
         </g>
         <g class="slide" style="animation-delay: 20s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[DARK READING]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Time to Ownership Is Your Largest Hidden Delay in Reducing Risk</text>
         </g>
         <g class="slide" style="animation-delay: 24s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SANS ISC]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/1...</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SECURITYWEEK]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Cryp...</text>
         </g>
         <g class="slide" style="animation-delay: 28s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SANS ISC]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SECURITYWEEK]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Fake Job Interview Led to 1Password Data Breach</text>
         </g>
         <g class="slide" style="animation-delay: 32s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[DARK READING]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Abbott Suffers 14M+ Data Breach &amp;amp; Class 1 Device Recall</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Amid Increasing Attacks, Small Businesses Need More Government Support</text>
         </g>
         <g class="slide" style="animation-delay: 36s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[DARK READING]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">What We Missed: Chinese Code Found in Air Force&#x27;s Platform One</text>
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft</text>
         </g>
 </svg>
