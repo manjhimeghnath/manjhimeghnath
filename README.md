@@ -4,18 +4,18 @@
 
 | Source | Headline |
 | :--- | :--- |
+| **BleepingComputer** | [SonicWall warns of critical SMA1000 flaw targeted in attacks](https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/) |
+| **SecurityWeek** | [Barracuda Warns of Third Exploited ESG Vulnerability Since November](https://www.securityweek.com/barracuda-warns-of-third-exploited-esg-vulnerability-since-november/) |
+| **SecurityWeek** | [SonicWall Fixes SMA 1000 Flaw After Suspected Attacks](https://www.securityweek.com/sonicwall-fixes-sma-1000-flaw-after-suspected-attacks/) |
+| **The Hacker News** | [CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal](https://thehackernews.com/2026/12/cisa-flags-21-flaws-under-active-attack.html) |
+| **BleepingComputer** | [1Password links November security breach to fake job interview](https://www.bleepingcomputer.com/news/security/1password-links-november-security-breach-to-fake-job-interview/) |
+| **The Hacker News** | [1Password Hack Began With a Fake Job Interview and Led to Customer Account Data Theft](https://thehackernews.com/2026/12/1password-hack-began-with-fake-job.html) |
+| **SANS ISC** | [ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)](https://isc.sans.edu/diary/rss/33640) |
+| **SANS ISC** | [Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)](https://isc.sans.edu/diary/rss/33636) |
 | **Dark Reading** | [Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall](https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall) |
 | **Dark Reading** | [What We Missed: Chinese Code Found in Air Force's Platform One](https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one) |
-| **Microsoft Security** | [How Project Hyenas found a missing reference in ksmbd](https://www.microsoft.com/en-us/security/blog/2026/12/17/hyenas-found-missing-reference-ksmbd/) |
-| **BleepingComputer** | [Booking.com warns of third-party breach exposing ID verification data](https://www.bleepingcomputer.com/news/security/bookingcom-warns-of-third-party-breach-exposing-id-verification-data/) |
-| **The Hacker News** | [Critical Node.js 26 JSON.parse Flaw Could Allow Unauthenticated Remote Code Execution](https://thehackernews.com/2026/12/critical-nodejs-26-jsonparse-flaw-could.html) |
-| **BleepingComputer** | [Redis suffers security breach exposing customer database backups](https://www.bleepingcomputer.com/news/security/redis-suffers-security-breach-exposing-customer-database-backups/) |
-| **The Hacker News** | [ThreatsDay: 18-Second Account Hijack, AI-Powered Bank Hacks, 100+ Critical Flaws and 17 More Stories](https://thehackernews.com/2026/12/threatsday-18-second-account-hijack-ai.html) |
-| **SecurityWeek** | [PHP Security Updates Resolve Critical Code Execution Vulnerabilities](https://www.securityweek.com/php-security-updates-resolve-critical-code-execution-vulnerabilities/) |
-| **ZATAZ** | [Belgique : Cloudflare et OpenDNS arrêtent leurs DNS publics](https://www.zataz.com/belgique-cloudflare-et-opendns-arretent-leurs-dns-publics/) |
-| **ZATAZ** | [NIS 2 : ce qui va changer pour les victimes de cyberattaques. Questions à la Députée Marie-Agnès Poussier-Winsback](https://www.zataz.com/nis2-victimes-cyberattaques/) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-18 00:21 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-18 09:21 UTC</sub>
 <!-- CYBER-NEWS:END -->
 ![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
 
