@@ -8,7 +8,7 @@
 
 | Source | Headline |
 | :--- | :--- |
-| **BleepingComputer** | [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/) |
+| **BleepingComputer** | [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
 | **BleepingComputer** | [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
 | **ZATAZ** | [Leocare piraté : les données d’assurés dérobées](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
 | **ZATAZ** | [Jacquie et Michel : deux fuites affichées !](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
@@ -24,7 +24,7 @@
 | **MSRC** | [Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
 | **MSRC** | [Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-19 16:51 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-19 21:05 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
