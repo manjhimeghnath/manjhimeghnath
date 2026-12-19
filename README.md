@@ -8,23 +8,23 @@
 
 | Source | Headline |
 | :--- | :--- |
-| **ZATAZ** | [Banque alimentaire : une fuite de données revendiquée](https://www.zataz.com/banque-alimentaire-pirate/) |
-| **ZATAZ** | [Manifestations : les réseaux sociaux sous surveillance](https://www.zataz.com/manifestations-les-reseaux-sociaux-sous-surveillance/) |
+| **BleepingComputer** | [GitHub 'fixes' in OpenAI Codex, Claude Code bug reports push malware](https://www.bleepingcomputer.com/news/security/github-fixes-in-openai-codex-claude-code-bug-reports-push-malware/) |
+| **BleepingComputer** | [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
+| **ZATAZ** | [Leocare piraté : les données d’assurés dérobées](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
+| **ZATAZ** | [Jacquie et Michel : deux fuites affichées !](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
+| **SecurityWeek** | [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) |
+| **SecurityWeek** | [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) |
 | **The Hacker News** | [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) |
 | **The Hacker News** | [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) |
-| **BleepingComputer** | [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/) |
 | **Schneier on Security** | [Friday Squid Blogging: Two Hours of Squid](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html) |
 | **Dark Reading** | [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
-| **BleepingComputer** | [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/) |
 | **Dark Reading** | [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
 | **Microsoft Security** | [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) |
 | **Microsoft Security** | [MDASH helps teams strengthen cryptography in source code](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/) |
 | **MSRC** | [Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
 | **MSRC** | [Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201) |
-| **SecurityWeek** | [In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Crypto Theft](https://www.securityweek.com/in-other-news-deloitte-breach-affects-390k-googles-gemini-titanium-record-crypto-theft/) |
-| **SecurityWeek** | [Fake Job Interview Led to 1Password Data Breach](https://www.securityweek.com/fake-job-interview-led-to-1password-data-breach/) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-19 11:47 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-19 16:51 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
