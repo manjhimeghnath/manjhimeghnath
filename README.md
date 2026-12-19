@@ -71,16 +71,15 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 
 </div>
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
 
 ## 🎯 Current Goal
 > **Become a Microsoft Security Architect and Security Evangelist**—translating complex Zero Trust, identity, threat detection, and data governance strategies into clear architectures, hands-on labs, and practical guidance for security teams and builders.
 
----
-
 ## 🏆 Certification Roadmap
 
----
 | Status | Exam | Focus Area | ![Focus](https://img.shields.io/badge/Corresponding%20LABS-Evangelist%20Guidance-brightgreen?style=for-the-badge) |
 | :---: | :---: | :--- | :--- |
 | ✅&nbsp;**Earned** | **SC&#8209;900** | Security, Compliance, and Identity Fundamentals | Completed Successfully |
@@ -89,7 +88,10 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 | 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;401** | Information Security & Compliance | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC401-Labs) |
 | 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;100** | Cybersecurity Architect | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
 | 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;500** | Cloud and AI Security Engineer Associate | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
----
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
 
 ## ⚡ Areas of Expertise
 
