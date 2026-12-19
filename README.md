@@ -54,7 +54,7 @@
 
 ## 🏆 Certification Roadmap
 
-| Status | Exam | Focus Area | Related LABS/Evangelist Assessment |
+| Status | Exam | Focus Area | Related LABS/Evangelist Guidance for Security Teams & Builders |
 | :---: | :---: | :--- | :--- |
 | ✅ **Earned** | **SC-900** | Security, Compliance, and Identity Fundamentals | Completed Successfully |
 | 🔄 **In Progress** | **SC-300** | Identity and Access Administrator | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC300-Labs) |
