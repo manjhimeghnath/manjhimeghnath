@@ -54,9 +54,9 @@
 
 ## 🏆 Certification Roadmap
 
-| Status | Exam | Focus Area |
-| :---: | :---: | :--- |
-| ✅ **Earned** | **SC-900** | Security, Compliance, and Identity Fundamentals | Related URL/Click Below |
+| Status | Exam | Focus Area | Related URL/Click Below |
+| :---: | :---: | :--- | :--- |
+| ✅ **Earned** | **SC-900** | Security, Compliance, and Identity Fundamentals | Completed Successfully |
 | 🔄 **In Progress** | **SC-300** | Identity and Access Administrator | ![Eng](https://github.com/manjhimeghnath/SC300-Labs) |
 | 🔄 **In Progress** | **SC-200** | Security Operations Analyst | ![Eng](https://github.com/manjhimeghnath/SC200-Labs) |
 | 🔄 **In Progress** | **SC-401** | Information Security & Compliance | ![Eng](https://github.com/manjhimeghnath/SC401-Labs) |
