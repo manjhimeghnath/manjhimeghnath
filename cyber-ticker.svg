@@ -14,13 +14,13 @@
       }
       .slide {
         opacity: 0;
-        animation: cycle 40s infinite;
+        animation: cycle 60s infinite;
       }
       @keyframes cycle {
         0% { opacity: 0; transform: translateY(8px); }
-        1.0% { opacity: 1; transform: translateY(0); }
-        8.75% { opacity: 1; transform: translateY(0); }
-        10.0% { opacity: 0; transform: translateY(-8px); }
+        0.67% { opacity: 1; transform: translateY(0); }
+        5.83% { opacity: 1; transform: translateY(0); }
+        6.67% { opacity: 0; transform: translateY(-8px); }
         100% { opacity: 0; }
       }
     </style>
@@ -37,43 +37,63 @@
   <!-- Rotating Headlines -->
   
         <g class="slide" style="animation-delay: 0s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[ZATAZ]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Banque alimentaire : une fuite de données revendiquée</text>
+        </g>
+        <g class="slide" style="animation-delay: 4s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[ZATAZ]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Manifestations : les réseaux sociaux sous surveillance</text>
+        </g>
+        <g class="slide" style="animation-delay: 8s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</text>
+        </g>
+        <g class="slide" style="animation-delay: 12s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Five Fake Meta Muse Apps on Apple&#x27;s App Store Hijack Facebook Accounts Despite 2FA</text>
+        </g>
+        <g class="slide" style="animation-delay: 16s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[BLEEPINGCOMPUTER]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Quest Diagnostics breach exposes health data of 2.45 million patients</text>
         </g>
-        <g class="slide" style="animation-delay: 4s;">
+        <g class="slide" style="animation-delay: 20s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SCHNEIER ON SECURITY]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Friday Squid Blogging: Two Hours of Squid</text>
         </g>
-        <g class="slide" style="animation-delay: 8s;">
+        <g class="slide" style="animation-delay: 24s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[DARK READING]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Hackers Hit 2 Polish Energy Companies, Cause Disruption</text>
         </g>
-        <g class="slide" style="animation-delay: 12s;">
+        <g class="slide" style="animation-delay: 28s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[BLEEPINGCOMPUTER]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">FreshBooks takes accounting platform offline after security threat</text>
         </g>
-        <g class="slide" style="animation-delay: 16s;">
+        <g class="slide" style="animation-delay: 32s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[DARK READING]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</text>
         </g>
-        <g class="slide" style="animation-delay: 20s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix A...</text>
-        </g>
-        <g class="slide" style="animation-delay: 24s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[THE HACKER NEWS]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs</text>
-        </g>
-        <g class="slide" style="animation-delay: 28s;">
+        <g class="slide" style="animation-delay: 36s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[MICROSOFT SECURITY]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Accelerating the transition to stronger cryptography</text>
         </g>
-        <g class="slide" style="animation-delay: 32s;">
+        <g class="slide" style="animation-delay: 40s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[MICROSOFT SECURITY]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">MDASH helps teams strengthen cryptography in source code</text>
         </g>
-        <g class="slide" style="animation-delay: 36s;">
+        <g class="slide" style="animation-delay: 44s;">
           <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[MSRC]</text>
           <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome</text>
+        </g>
+        <g class="slide" style="animation-delay: 48s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[MSRC]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome</text>
+        </g>
+        <g class="slide" style="animation-delay: 52s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SECURITYWEEK]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">In Other News: Deloitte Breach Affects 390k, Google’s Gemini Titanium, Record Cryp...</text>
+        </g>
+        <g class="slide" style="animation-delay: 56s;">
+          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[SECURITYWEEK]</text>
+          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">Fake Job Interview Led to 1Password Data Breach</text>
         </g>
 </svg>
