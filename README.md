@@ -45,8 +45,6 @@
 
 <div align="left">
 
-## [Hi, I'm Megh Nath Manjhi 👋](./assets/header-gradient.svg) | [Bonjour, je suis Megh Nath Manjhi 👋](./assets/header-gradient.svg)
-
 ![Cybersecurity Evangelist](https://img.shields.io/badge/Cybersecurity-Evangelist-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Aspiring Microsoft Security Architect](https://img.shields.io/badge/Aspiring-Microsoft%20Security%20Architect-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 [![Focus](https://img.shields.io/badge/Architecture-Zero%20Trust%20%26%20IAM-0EA5E9?style=for-the-badge&logo=shield&logoColor=white)](#areas-of-expertise)
