@@ -22,7 +22,7 @@ FEEDS = [
     ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
 ]
 
-MAX_HEADLINES = 10
+MAX_HEADLINES = 15
 SVG_PATH = "cyber-ticker.svg"
 README_PATH = "README.md"
 
