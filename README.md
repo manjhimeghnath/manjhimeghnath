@@ -67,7 +67,15 @@
 | 🔄 **In Progress** | **SC-401** | Information Security & Compliance | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC401-Labs) |
 | 🔄 **In Progress** | **SC-100** | Cybersecurity Architect | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
 | 🔄 **In Progress** | **SC-500** | Cloud and AI Security Engineer Associate | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
-
+---
+| Status | Exam | Focus Area | ![Focus](https://img.shields.io/badge/Corresponding%20LABS-Evangelist%20Guidance-brightgreen?style=for-the-badge) |
+| :---: | :---: | :--- | :--- |
+| ✅&nbsp;**Earned** | **SC&#8209;900** | Security, Compliance, and Identity Fundamentals | Completed Successfully |
+| 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;300** | Identity and Access Administrator | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC300-Labs) |
+| 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;200** | Security Operations Analyst | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC200-Labs) |
+| 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;401** | Information Security & Compliance | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC401-Labs) |
+| 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;100** | Cybersecurity Architect | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
+| 🔄&nbsp;**In&nbsp;Progress** | **SC&#8209;500** | Cloud and AI Security Engineer Associate | [🎯 Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
 ---
 
 ## ⚡ Areas of Expertise
