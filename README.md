@@ -40,7 +40,7 @@
 
 <div align="left">
 
-# [Hi, I'm Megh Nath Manjhi 👋](./assets/header-gradient.svg) | [Bonjour, je suis Megh Nath Manjhi 👋](./assets/header-gradient.svg)
+## [Hi, I'm Megh Nath Manjhi 👋](./assets/header-gradient.svg) | [Bonjour, je suis Megh Nath Manjhi 👋](./assets/header-gradient.svg)
 
 ![Cybersecurity Evangelist](https://img.shields.io/badge/Cybersecurity-Evangelist-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Aspiring Microsoft Security Architect](https://img.shields.io/badge/Aspiring-Microsoft%20Security%20Architect-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
