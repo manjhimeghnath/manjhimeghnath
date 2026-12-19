@@ -97,7 +97,10 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 * 🚨 **Security Operations (SecOps):** Threat hunting, alert triage, automated response playbooks, and continuous detection tuning.
 * ☁️ **Cloud Security:** Securing hybrid and cloud workloads, posture management, and defense-in-depth controls.
 
----
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:050811,50:0F172A,100:050811&stroke=00E5FF&strokeWidth=1&height=26&fontSize=11&fontColor=00E5FF&text=%E2%9A%A1%20AI%20TELEMETRY%20%E2%80%A2%20THREAT%20STREAM%20%E2%80%A2%20EVANGELIST%20PROFILE" width="100%" alt="AI Telemetry Divider" />
+</p>
+
 # 🚨 Cybersecurity Feeds EN/FR
 
 ## Official & Government
