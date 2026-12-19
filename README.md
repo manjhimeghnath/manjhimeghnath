@@ -80,8 +80,8 @@
 
 ## Official & Government
 
-| Source | Language | Website |
-| :--- | :---: | :--- | 
+| Source | Language | Website | RSS / JSON Feed |
+| :--- | :---: | :--- | :--- |
 | **CISA KEV Catalog** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [cisa.gov](https://www.cisa.gov/known-exploited-vulnerabilities-catalog) | [`known-exploited-vulnerabilities.json`](https://www.cisa.gov/cybersecurity-advisories/known-exploited-vulnerabilities.json) |
 | **CISA Advisories** | ![EN](https://img.shields.io/badge/EN-1f6feb?style=flat-square) | [cisa.gov](https://www.cisa.gov/news-events/cybersecurity-advisories) | [`all.xml`](https://www.cisa.gov/cybersecurity-advisories/all.xml) |
 | **CERT-FR Alertes** | ![FR](https://img.shields.io/badge/FR-238636?style=flat-square) | [cert.cyber.gouv.fr](https://cert.cyber.gouv.fr/) | [`/feed/`](https://cert.cyber.gouv.fr/feed/) |
