@@ -1,4 +1,4 @@
-<p align="center">
+<p align="left">
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0078D4,50:00B4D8,100:10B981&height=70&fontSize=24&fontColor=FFFFFF&text=%F0%9F%9A%A8%20Live%20Cybersecurity%20Threat%20Intelligence" width="100%" alt="Live Cybersecurity Threat Intelligence" />
 </p>
 
