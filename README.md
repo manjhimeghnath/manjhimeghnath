@@ -38,7 +38,7 @@
 
 
 
-<div align="center">
+<div align="left">
   
 # Hi, I'm Meghnath 👋 | Bonjour, je suis Meghnath 👋
 
