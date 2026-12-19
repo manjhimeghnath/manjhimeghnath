@@ -44,7 +44,8 @@
 
 ![Cybersecurity Evangelist](https://img.shields.io/badge/Cybersecurity-Evangelist-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Aspiring Microsoft Security Architect](https://img.shields.io/badge/Aspiring-Microsoft%20Security%20Architect-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
-![Mission Security Evangelist 64](https://img.shields.io/badge/Mission%20Security%20Evangelist%2064-All%20MS%20Security%20Certs%20in%2064%20Days-brightgreen?style=for-the-badge)
+[![Focus](https://img.shields.io/badge/Architecture-Zero%20Trust%20%26%20IAM-0EA5E9?style=for-the-badge&logo=shield&logoColor=white)](#areas-of-expertise)
+[![Status](https://img.shields.io/badge/Track-SC--100%20%7C%20SC--200%20%7C%20SC--300%20%7C%20SC--401-7C3AED?style=for-the-badge)](#certification-roadmap)
 <img src="https://flagcdn.com/32x24/gb.png" height="28" alt="UK Flag" /> ![English](https://img.shields.io/badge/English-Near--Native-success?style=for-the-badge) &nbsp; <img src="https://flagcdn.com/32x24/fr.png" height="28" alt="France Flag" /> ![French](https://img.shields.io/badge/Français-Niveau%20Quasi--Natif-0055A4?style=for-the-badge)
 <img src="https://flagcdn.com/24x18/gb.png" width="20" alt="UK Flag" /> **English** — *Near-Native* &nbsp;&nbsp;|&nbsp;&nbsp; <img src="https://flagcdn.com/24x18/fr.png" width="20" alt="France Flag" /> **Français** — *Niveau Quasi-Natif*
 
