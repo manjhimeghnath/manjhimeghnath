@@ -4,18 +4,18 @@
 
 | Source | Headline |
 | :--- | :--- |
+| **BleepingComputer** | [Quest Diagnostics breach exposes health data of 2.45 million patients](https://www.bleepingcomputer.com/news/security/quest-diagnostics-breach-exposes-health-data-of-245-million-patients/) |
+| **Schneier on Security** | [Friday Squid Blogging: Two Hours of Squid](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html) |
+| **Dark Reading** | [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
 | **BleepingComputer** | [FreshBooks takes accounting platform offline after security threat](https://www.bleepingcomputer.com/news/security/freshbooks-takes-accounting-platform-offline-after-security-threat/) |
-| **BleepingComputer** | [Polish energy giants hit by cyberattacks disrupting gas station sales](https://www.bleepingcomputer.com/news/security/polish-energy-giants-hit-by-cyberattacks-disrupting-gas-station-sales/) |
 | **Dark Reading** | [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
 | **The Hacker News** | [New Rust-Based SUOMIRAT Backdoor With Worming Capabilities Deployed via ClickFix Attacks](https://thehackernews.com/2026/12/new-rust-based-suomirat-backdoor-with.html) |
 | **The Hacker News** | [Hackers Exploit Eight Mitel MiCollab and MiVoice Flaws, Including Critical RCE Bugs](https://thehackernews.com/2026/12/hackers-exploit-eight-mitel-micollab.html) |
 | **Microsoft Security** | [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) |
 | **Microsoft Security** | [MDASH helps teams strengthen cryptography in source code](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/) |
-| **ZATAZ** | [Booking.com : alerte sur les données d’identité](https://www.zataz.com/booking-com-alerte-sur-les-donnees-didentite/) |
-| **ZATAZ** | [Alerte ZATAZ : attention à la fausse mise à jour Ledger](https://www.zataz.com/alerte-zataz-attention-a-la-fausse-mise-a-jour-ledger/) |
-| **Dark Reading** | [Time to Ownership Is Your Largest Hidden Delay in Reducing Risk](https://www.darkreading.com/cyber-risk/ownership-is-your-largest-hidden-delay-reducing-risk) |
+| **MSRC** | [Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-18 21:47 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-19 04:45 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
