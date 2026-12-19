@@ -39,12 +39,12 @@
 
 
 <div align="center">
+  
 # Hi, I'm Meghnath 👋 | Bonjour, je suis Meghnath 👋
 
 ![Cybersecurity Evangelist](https://img.shields.io/badge/Cybersecurity-Evangelist-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
 ![Aspiring Microsoft Security Architect](https://img.shields.io/badge/Aspiring-Microsoft%20Security%20Architect-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
 ![Mission Security Evangelist 64](https://img.shields.io/badge/Mission%20Security%20Evangelist%2064-All%20MS%20Security%20Certs%20in%2064%20Days-brightgreen?style=for-the-badge)
-
 ![English](https://img.shields.io/badge/🇬🇧%20English-Near--Native-success?style=for-the-badge)
 ![French](https://img.shields.io/badge/🇫🇷%20Français-Niveau%20Quasi--Natif-0055A4?style=for-the-badge)
 
