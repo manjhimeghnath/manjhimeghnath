@@ -39,10 +39,30 @@
 
 
 <div align="center">
+# Hi, I'm Meghnath 👋 | Bonjour, je suis Meghnath 👋
+
+![Cybersecurity Evangelist](https://img.shields.io/badge/Cybersecurity-Evangelist-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
+![Aspiring Microsoft Security Architect](https://img.shields.io/badge/Aspiring-Microsoft%20Security%20Architect-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Mission Security Evangelist 64](https://img.shields.io/badge/Mission%20Security%20Evangelist%2064-All%20MS%20Security%20Certs%20in%2064%20Days-brightgreen?style=for-the-badge)
+
+![English](https://img.shields.io/badge/🇬🇧%20English-Near--Native-success?style=for-the-badge)
+![French](https://img.shields.io/badge/🇫🇷%20Français-Niveau%20Quasi--Natif-0055A4?style=for-the-badge)
+
+---
+
+### 🇬🇧 English — Intro & Goal
+
+I'm a **Cybersecurity Evangelist** and **Aspiring Microsoft Security Architect** focused on Identity, Security Operations, Compliance, Cloud, and AI Security. I am currently driving **Mission Security Evangelist 64**—my personal goal to earn **every Microsoft Security certification in 64 days** while documenting hands-on labs, architecture diagrams, and real-world guidance for the community.
+
+---
+
+### 🇫🇷 Français — Présentation & Objectif
+
+Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Security**, passionné par la gestion des identités, le SOC, la conformité, le cloud et la sécurité de l'IA. Je mène actuellement **Mission Security Evangelist 64** — mon défi personnel visant à obtenir **toutes les certifications Microsoft Security en 64 jours**, tout en partageant des labs pratiques, des schémas d'architecture et des guides concrets avec la communauté.
 
 # Hi, I'm Meghnath 👋
 
-### 🛡️ Cybersecurity Evangelist • Aspiring Microsoft Security Architect • **Mission Security Evangelist 64**
+### 🛡️ Cybersecurity Evangelist • Aspiring Microsoft Security Architect • **Mission Security Evangelist 64 (my individual goal to all MS Security Certifications with 64 Days) **
 
 [![Mission](https://img.shields.io/badge/Mission-Security%20Evangelist%2064-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](#current-goal)
 [![Focus](https://img.shields.io/badge/Architecture-Zero%20Trust%20%26%20IAM-0EA5E9?style=for-the-badge&logo=shield&logoColor=white)](#areas-of-expertise)
@@ -59,14 +79,6 @@
 
 ## 🏆 Certification Roadmap
 
-| Status | Exam | Focus Area | ![Focus](https://img.shields.io/badge/Corresponding%20LABS-Evangelist%20Guidance-brightgreen?style=for-the-badge) |
-| :---: | :---: | :--- | :--- |
-| ✅ **Earned** | **SC-900** | Security, Compliance, and Identity Fundamentals | Completed Successfully |
-| 🔄 **In Progress** | **SC-300** | Identity and Access Administrator | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC300-Labs) |
-| 🔄 **In Progress** | **SC-200** | Security Operations Analyst | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC200-Labs) |
-| 🔄 **In Progress** | **SC-401** | Information Security & Compliance | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC401-Labs) |
-| 🔄 **In Progress** | **SC-100** | Cybersecurity Architect | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
-| 🔄 **In Progress** | **SC-500** | Cloud and AI Security Engineer Associate | ![🎯Click Here for Hands-on LABS](https://github.com/manjhimeghnath/SC100-Architecture) |
 ---
 | Status | Exam | Focus Area | ![Focus](https://img.shields.io/badge/Corresponding%20LABS-Evangelist%20Guidance-brightgreen?style=for-the-badge) |
 | :---: | :---: | :--- | :--- |
