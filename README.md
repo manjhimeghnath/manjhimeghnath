@@ -40,6 +40,21 @@
 
 <div align="left">
   
+<img src="https://flagcdn.com/24x18/gb.png" width="20" alt="UK Flag" /> **English** — *Near-Native* &nbsp;&nbsp;|&nbsp;&nbsp; <img src="https://flagcdn.com/24x18/fr.png" width="20" alt="France Flag" /> **Français** — *Niveau Quasi-Natif*
+
+---
+
+### <img src="https://flagcdn.com/24x18/gb.png" width="22" alt="UK Flag" /> English — Intro & Goal
+
+I'm a **Cybersecurity Evangelist** and **Aspiring Microsoft Security Architect** focused on Identity, Security Operations, Compliance, Cloud, and AI Security. I am currently driving **Mission Security Evangelist 64**—my personal goal to earn **every Microsoft Security certification in 64 days** while documenting hands-on labs, architecture diagrams, and real-world guidance for the community.
+
+---
+
+### <img src="https://flagcdn.com/24x18/fr.png" width="22" alt="France Flag" /> Français — Présentation & Objectif
+
+Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Security**, passionné par la gestion des identités, le SOC, la conformité, le cloud et la sécurité de l'IA. Je mène actuellement **Mission Security Evangelist 64** — mon défi personnel visant à obtenir **toutes les certifications Microsoft Security en 64 jours**, tout en partageant des labs pratiques, des schémas d'architecture et des guides concrets avec la communauté.
+
+---
 # Hi, I'm Meghnath 👋 | Bonjour, je suis Meghnath 👋
 
 ![Cybersecurity Evangelist](https://img.shields.io/badge/Cybersecurity-Evangelist-0A66C2?style=for-the-badge&logo=microsoft&logoColor=white)
