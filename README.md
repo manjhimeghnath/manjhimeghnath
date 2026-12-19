@@ -37,7 +37,9 @@
 
 
 
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:0078D4,50:00B4D8,100:10B981&height=70&fontSize=24&fontColor=FFFFFF&text=Hi,%20I'm%20Megh%20Nath%20Manjhi%20%F0%9F%91%8B%20%7C%20Bonjour,%20je%20suis%20Megh%20Nath%20Manjhi%20%F0%9F%91%8B" width="100%" alt="Hi, I'm Megh Nath Manjhi | Bonjour, je suis Megh Nath Manjhi" />
