@@ -36,7 +36,6 @@ FEEDS = [
     ("MSRC", "https://api.msrc.microsoft.com/update-guide/rss", 2),
 ]
 
-
 def truncate(text: str, max_len: int = 86) -> str:
     text = re.sub(r"\s+", " ", text).strip()
     return text if len(text) <= max_len else text[: max_len - 1].rstrip() + "…"
@@ -60,7 +59,6 @@ def render_pill_svg(source: str, title: str, label_bg: str, body_bg: str, label_
   <text x="{label_w + 14}" y="19.5" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">{safe_title}</text>
 </svg>'''
 
-
 def fetch_items() -> list[tuple[str, str, str]]:
     items: list[tuple[str, str, str]] = []
     for source, url, limit in FEEDS:
@@ -73,7 +71,6 @@ def fetch_items() -> list[tuple[str, str, str]]:
         if len(items) >= MAX_ITEMS:
             break
     return items[:MAX_ITEMS]
-
 
 def main() -> None:
     SVG_DIR.mkdir(parents=True, exist_ok=True)
@@ -119,7 +116,6 @@ def main() -> None:
     updated = pattern.sub(f"{START_MARKER}\n{new_section}\n{END_MARKER}", readme_text)
     README_PATH.write_text(updated, encoding="utf-8")
     print(f"Updated {len(items)} AI-themed SVG pills in {README_PATH}")
-
 
 if __name__ == "__main__":
     main()
