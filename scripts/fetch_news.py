@@ -35,8 +35,13 @@ FEEDS = [
 ]
 
 
-def truncate(text: str, max_len: int = 86) -> str:
+def clean_alt(text: str) -> str:
     cleaned = re.sub(r"\s+", " ", html.unescape(text)).strip()
+    return re.sub(r"[\[\]!|]", "", cleaned).strip()
+
+
+def truncate(text: str, max_len: int = 86) -> str:
+    cleaned = clean_alt(text)
     if len(cleaned) <= max_len:
         return cleaned
     return cleaned[: max_len - 1].rstrip() + "…"
@@ -77,44 +82,79 @@ def extract_existing_items(markdown_text: str) -> list[tuple[str, str, str]]:
     if not block_match:
         raise ValueError(f"Markers {START_MARKER} ... {END_MARKER} not found.")
 
-    block = block_match.group(1)
     items: list[tuple[str, str, str]] = []
-
-    for line in block.splitlines():
-        row_match = re.match(
-            r"^\|\s*\*\*(.+?)\*\*\s*\|\s*\[(.+?)\]\((https?://[^)\s]+)\)\s*\|$",
-            line.strip(),
+    for line in block_match.group(1).splitlines():
+        line = line.strip()
+        # Match linked SVG pills: | **Source** | [![alt](./path.svg)](https://...) |
+        pill_match = re.match(
+            r"^\|\s*\*\*(.+?)\*\*\s*\|\s*\[!\[(.+?)\]\([^)]+\)\]\((https?://[^)\s]+)\)\s*\|$",
+            line,
         )
-        if row_match:
-            source, title, link = row_match.groups()
-            items.append((source.strip(), title.strip(), link.strip()))
+        if pill_match:
+            source, alt, link = pill_match.groups()
+            items.append((source.strip(), clean_alt(alt), link.strip()))
+            continue
+
+        # Match plain links: | **Source** | [Title](https://...) |
+        link_match = re.match(
+            r"^\|\s*\*\*(.+?)\*\*\s*\|\s*\[(.+?)\]\((https?://[^)\s]+)\)\s*\|$",
+            line,
+        )
+        if link_match:
+            source, title, link = link_match.groups()
+            items.append((source.strip(), clean_alt(title), link.strip()))
 
     if not items:
         raise RuntimeError("No existing Markdown table rows found inside CYBER-NEWS markers.")
     return items[:MAX_ITEMS]
 
 
-def fetch_rss_items() -> list[tuple[str, str, str]]:
+def fetch_rss_items(fallback_items: list[tuple[str, str, str]]) -> list[tuple[str, str, str]]:
     items: list[tuple[str, str, str]] = []
+    seen_urls: set[str] = set()
+
     for source, url, limit in FEEDS:
-        parsed = feedparser.parse(url)
-        for entry in parsed.entries[:limit]:
-            title = str(entry.get("title", "")).strip()
-            link = str(entry.get("link", "")).strip()
-            if title and link:
-                items.append((source, title, link))
+        try:
+            parsed = feedparser.parse(url)
+            added = 0
+            for entry in parsed.entries:
+                title = str(entry.get("title", "")).strip()
+                link = str(entry.get("link", "")).strip()
+                if title and link and link not in seen_urls:
+                    items.append((source, clean_alt(title), link))
+                    seen_urls.add(link)
+                    added += 1
+                    if added >= limit or len(items) >= MAX_ITEMS:
+                        break
+        except Exception:
+            continue
         if len(items) >= MAX_ITEMS:
             break
+
+    # Top up from existing items if RSS feeds are rate-limited or blocked
+    for item in fallback_items:
+        if len(items) >= MAX_ITEMS:
+            break
+        if item[2] not in seen_urls:
+            items.append(item)
+            seen_urls.add(item[2])
+
     return items[:MAX_ITEMS]
 
 
-def build_section(items: list[tuple[str, str, str]], svg_dir: Path, source_note: str) -> str:
+def build_section(
+    items: list[tuple[str, str, str]],
+    svg_dir: Path,
+    banner_path: Path,
+    source_note: str,
+) -> str:
     svg_dir.mkdir(parents=True, exist_ok=True)
     for old_svg in svg_dir.glob("pill-*.svg"):
         old_svg.unlink()
 
+    banner_ref = "./cyber-ticker.svg" if banner_path.exists() else f"./{svg_dir.as_posix()}/pill-01.svg"
     lines = [
-        "![Live Cybersecurity Threat Feed](./cyber-ticker.svg)",
+        f"![Live Cybersecurity Threat Feed]({banner_ref})",
         "",
         "| Source | Live Headline |",
         "| :--- | :--- |",
@@ -127,7 +167,7 @@ def build_section(items: list[tuple[str, str, str]], svg_dir: Path, source_note:
             render_pill_svg(source, title, label_bg, body_bg, label_fg),
             encoding="utf-8",
         )
-        safe_alt = title.replace("[", "").replace("]", "")
+        safe_alt = clean_alt(title)
         rel_svg = f"./{svg_path.as_posix()}"
         lines.append(f"| **{source}** | [![{safe_alt}]({rel_svg})]({link}) |")
 
@@ -145,25 +185,38 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Update CYBER-NEWS section with AI-themed SVG pills.")
     parser.add_argument("--file", default="README.md", help="Target Markdown file path.")
     parser.add_argument("--svg-dir", default="assets/cyber-pills", help="Output directory for SVG pills.")
+    parser.add_argument("--banner", default="cyber-ticker.svg", help="Optional top ticker SVG path.")
     parser.add_argument(
         "--from-existing",
         action="store_true",
-        help="Decorate the existing URLs already inside the Markdown block instead of fetching RSS.",
+        help="Decorate existing URLs already inside the Markdown block instead of fetching RSS.",
     )
     args = parser.parse_args()
 
     md_path = Path(args.file)
     svg_dir = Path(args.svg_dir)
+    banner_path = Path(args.banner)
     original_text = md_path.read_text(encoding="utf-8")
 
+    existing_items: list[tuple[str, str, str]] = []
+    try:
+        existing_items = extract_existing_items(original_text)
+    except Exception:
+        existing_items = []
+
     if args.from_existing:
-        items = extract_existing_items(original_text)
+        if not existing_items:
+            raise RuntimeError("No existing rows found to migrate.")
+        items = existing_items
         source_note = "Migrated from existing feeds"
     else:
-        items = fetch_rss_items()
+        items = fetch_rss_items(existing_items)
         source_note = "RSS sync"
 
-    new_section = build_section(items, svg_dir, source_note)
+    if not items:
+        raise RuntimeError("No cybersecurity feed items available; aborting README update.")
+
+    new_section = build_section(items, svg_dir, banner_path, source_note)
     pattern = re.compile(
         rf"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",
         flags=re.DOTALL,
