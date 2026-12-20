@@ -6,25 +6,25 @@
 <!-- CYBER-NEWS:START -->
 ![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
 
-| Source | Headline |
+| Source | Live Headline |
 | :--- | :--- |
-| **BleepingComputer** | [Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
-| **BleepingComputer** | [Konami breach impacts up to 2.24 million accounts dating back to 2003](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
-| **ZATAZ** | [Leocare piraté : les données d’assurés dérobées](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
-| **ZATAZ** | [Jacquie et Michel : deux fuites affichées !](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
-| **SecurityWeek** | [Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) |
-| **SecurityWeek** | [Russian Jailed in US for Role in ICS Hacking Spree](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) |
-| **The Hacker News** | [Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) |
-| **The Hacker News** | [Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) |
-| **Schneier on Security** | [Friday Squid Blogging: Two Hours of Squid](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html) |
-| **Dark Reading** | [Hackers Hit 2 Polish Energy Companies, Cause Disruption](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
-| **Dark Reading** | [Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
-| **Microsoft Security** | [Accelerating the transition to stronger cryptography](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) |
-| **Microsoft Security** | [MDASH helps teams strengthen cryptography in source code](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/) |
-| **MSRC** | [Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
-| **MSRC** | [Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201) |
+| **BleepingComputer** | [![Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](./assets/cyber-pills/pill-01.svg)](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
+| **BleepingComputer** | [![Konami breach impacts up to 2.24 million accounts dating back to 2003](./assets/cyber-pills/pill-02.svg)](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
+| **ZATAZ** | [![Leocare piraté : les données d’assurés dérobées](./assets/cyber-pills/pill-03.svg)](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
+| **ZATAZ** | [![Jacquie et Michel : deux fuites affichées !](./assets/cyber-pills/pill-04.svg)](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
+| **SecurityWeek** | [![Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](./assets/cyber-pills/pill-05.svg)](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) |
+| **SecurityWeek** | [![Russian Jailed in US for Role in ICS Hacking Spree](./assets/cyber-pills/pill-06.svg)](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) |
+| **The Hacker News** | [![Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](./assets/cyber-pills/pill-07.svg)](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) |
+| **The Hacker News** | [![Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA](./assets/cyber-pills/pill-08.svg)](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) |
+| **Schneier on Security** | [![Friday Squid Blogging: Two Hours of Squid](./assets/cyber-pills/pill-09.svg)](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html) |
+| **Dark Reading** | [![Hackers Hit 2 Polish Energy Companies, Cause Disruption](./assets/cyber-pills/pill-10.svg)](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
+| **Dark Reading** | [![Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack](./assets/cyber-pills/pill-11.svg)](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
+| **Microsoft Security** | [![Accelerating the transition to stronger cryptography](./assets/cyber-pills/pill-12.svg)](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) |
+| **Microsoft Security** | [![MDASH helps teams strengthen cryptography in source code](./assets/cyber-pills/pill-13.svg)](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/) |
+| **MSRC** | [![Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](./assets/cyber-pills/pill-14.svg)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
+| **MSRC** | [![Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome](./assets/cyber-pills/pill-15.svg)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 04:35 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 06:46 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
