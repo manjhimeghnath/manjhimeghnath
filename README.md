@@ -27,6 +27,9 @@
 <sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 12:42 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
 
 
 
