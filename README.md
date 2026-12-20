@@ -122,6 +122,10 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 | **ENISA News** | ![EN](https://img.shields.io/badge/EN-4C1D95?style=flat-square) | [![Portal](https://img.shields.io/badge/enisa.europa.eu-1E1B4B?style=flat-square)](https://www.enisa.europa.eu/) | [![RSS](https://img.shields.io/badge/%2Frss-0E7490?style=flat-square)](https://www.enisa.europa.eu/rss) |
 | **NIST Cybersecurity** | ![EN](https://img.shields.io/badge/EN-4C1D95?style=flat-square) | [![Portal](https://img.shields.io/badge/nist.gov-1E1B4B?style=flat-square)](https://www.nist.gov/cybersecurity) | [![RSS](https://img.shields.io/badge/rss.xml-0E7490?style=flat-square)](https://www.nist.gov/cybersecurity/rss.xml) |
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
+
 ## 📰 News Sites
 
 | Source | Lang | Portal | Feed |
@@ -138,6 +142,10 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 | **LeMagIT** | ![FR](https://img.shields.io/badge/FR-0E7490?style=flat-square) | [![Portal](https://img.shields.io/badge/lemagit.fr-1E1B4B?style=flat-square)](https://www.lemagit.fr/) | [![RSS](https://img.shields.io/badge/Syndication.xml-1D4ED8?style=flat-square)](https://www.lemagit.fr/rss/ContentSyndication.xml) |
 | **IT-Connect** | ![FR](https://img.shields.io/badge/FR-0E7490?style=flat-square) | [![Portal](https://img.shields.io/badge/it-connect.fr-1E1B4B?style=flat-square)](https://www.it-connect.fr/) | [![RSS](https://img.shields.io/badge/%2Ffeed%2F-1D4ED8?style=flat-square)](https://www.it-connect.fr/feed/) |
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
+
 ## 🔬 Blogs & Research
 
 | Source | Lang | Portal | Feed |
@@ -151,6 +159,10 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 | **Microsoft Security Blog** | ![EN](https://img.shields.io/badge/EN-4C1D95?style=flat-square) | [![Portal](https://img.shields.io/badge/security%2Fblog-1E1B4B?style=flat-square)](https://www.microsoft.com/en-us/security/blog/) | [![RSS](https://img.shields.io/badge/%2Ffeed%2F-0E7490?style=flat-square)](https://www.microsoft.com/en-us/security/blog/feed/) |
 | **MSRC Blog** | ![EN](https://img.shields.io/badge/EN-4C1D95?style=flat-square) | [![Portal](https://img.shields.io/badge/msrc.microsoft.com-1E1B4B?style=flat-square)](https://msrc.microsoft.com/blog/) | [![RSS](https://img.shields.io/badge/%2Frss-0E7490?style=flat-square)](https://msrc.microsoft.com/blog/rss) |
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
+
 ## 🇫🇷 French Veille
 
 | Source | Lang | Portal | Feed |
@@ -160,6 +172,10 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 | **How2Cyber** | ![FR](https://img.shields.io/badge/FR-0E7490?style=flat-square) | [![Portal](https://img.shields.io/badge/how2cyber.org-1E1B4B?style=flat-square)](https://www.how2cyber.org/veille-cyber) | [![RSS](https://img.shields.io/badge/%2Ffeed-1D4ED8?style=flat-square)](https://www.how2cyber.org/feed) |
 | **NoLimitSecu Podcast** | ![FR](https://img.shields.io/badge/FR-0E7490?style=flat-square) | [![Portal](https://img.shields.io/badge/nolimitsecu.fr-1E1B4B?style=flat-square)](https://nolimitsecu.fr/) | [![Podcast](https://img.shields.io/badge/%2Ffeed%2Fpodcast-1D4ED8?style=flat-square)](https://nolimitsecu.fr/feed/podcast/) |
 
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
+
 ## ![Microsoft](https://img.shields.io/badge/Microsoft-312E81?style=for-the-badge&logo=microsoft&logoColor=22D3EE)
 
 | Source | Lang | Overview | Portal | Feed |
@@ -168,4 +184,6 @@ Je suis **évangéliste en cybersécurité** et **futur architecte Microsoft Sec
 | **MSRC** | ![EN](https://img.shields.io/badge/EN-4C1D95?style=flat-square) | Vulnerability advisories, CVRF/CSAF updates, and bug bounty guidance. | [![Portal](https://img.shields.io/badge/msrc-1E1B4B?style=flat-square)](https://www.microsoft.com/en-us/msrc) | [![RSS](https://img.shields.io/badge/update--guide%2Frss-0E7490?style=flat-square)](https://api.msrc.microsoft.com/update-guide/rss) |
 | **Microsoft Research** | ![EN](https://img.shields.io/badge/EN-4C1D95?style=flat-square) | Applied AI, systems security, and cryptography research. | [![Portal](https://img.shields.io/badge/research-1E1B4B?style=flat-square)](https://www.microsoft.com/en-us/research/) | [![RSS](https://img.shields.io/badge/%2Fresearch%2Ffeed%2F-0E7490?style=flat-square)](https://www.microsoft.com/en-us/research/feed/) |
 
-
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
+</p>
