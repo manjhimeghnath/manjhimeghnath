@@ -8,7 +8,7 @@
 
 | Source | Live Headline |
 | :--- | :--- |
-| **BleepingComputer** | [![Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](./assets/cyber-pills/pill-01.svg)](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
+| **BleepingComputer** | [![Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](./assets/cyber-pills/pill-01.svg?v=202612201206)](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
 | **BleepingComputer** | [![Konami breach impacts up to 2.24 million accounts dating back to 2003](./assets/cyber-pills/pill-02.svg)](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
 | **ZATAZ** | [![Leocare piraté : les données d’assurés dérobées](./assets/cyber-pills/pill-03.svg)](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
 | **ZATAZ** | [![Jacquie et Michel : deux fuites affichées](./assets/cyber-pills/pill-04.svg)](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
