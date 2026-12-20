@@ -4,7 +4,7 @@
 
 # 🚨 Live Cybersecurity Threat Intelligence
 <!-- CYBER-NEWS:START -->
-![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
+![Live Cybersecurity Threat Feed](./assets/cyber-pills/pill-01.svg)
 
 | Source | Live Headline |
 | :--- | :--- |
