@@ -4,14 +4,14 @@
 
 # 🚨 Live Cybersecurity Threat Intelligence
 <!-- CYBER-NEWS:START -->
-![Live Cybersecurity Threat Feed](./assets/cyber-pills/pill-01.svg)
+![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
 
 | Source | Live Headline |
 | :--- | :--- |
 | **BleepingComputer** | [![Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware](./assets/cyber-pills/pill-01.svg)](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
 | **BleepingComputer** | [![Konami breach impacts up to 2.24 million accounts dating back to 2003](./assets/cyber-pills/pill-02.svg)](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
 | **ZATAZ** | [![Leocare piraté : les données d’assurés dérobées](./assets/cyber-pills/pill-03.svg)](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
-| **ZATAZ** | [![Jacquie et Michel : deux fuites affichées !](./assets/cyber-pills/pill-04.svg)](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
+| **ZATAZ** | [![Jacquie et Michel : deux fuites affichées](./assets/cyber-pills/pill-04.svg)](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
 | **SecurityWeek** | [![Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks](./assets/cyber-pills/pill-05.svg)](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) |
 | **SecurityWeek** | [![Russian Jailed in US for Role in ICS Hacking Spree](./assets/cyber-pills/pill-06.svg)](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) |
 | **The Hacker News** | [![Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP](./assets/cyber-pills/pill-07.svg)](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) |
@@ -26,7 +26,6 @@
 
 <sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 06:46 UTC</sub>
 <!-- CYBER-NEWS:END -->
-
 
 
 
