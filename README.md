@@ -52,7 +52,29 @@
 <!-- CYBER-NEWS:END -->
 
 
-
+<!-- CYBER-NEWS:START -->
+<section class="ai-feed" style="background:#0b1021;padding:18px;border-radius:12px;border:1px solid #312e81;font-family:system-ui,sans-serif;">
+  <img src="./cyber-ticker.svg" alt="Live Cybersecurity Threat Feed" style="width:100%;border-radius:8px;margin-bottom:14px;" />
+  <div style="display:grid;gap:8px;">
+    <a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" style="display:block;padding:10px 14px;border-radius:8px;background:#312e81;color:#eef2ff;text-decoration:none;"><strong>BleepingComputer</strong> — Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</a>
+    <a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/" style="display:block;padding:10px 14px;border-radius:8px;background:#312e81;color:#eef2ff;text-decoration:none;"><strong>BleepingComputer</strong> — Konami breach impacts up to 2.24 million accounts dating back to 2003</a>
+    <a href="https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/" style="display:block;padding:10px 14px;border-radius:8px;background:#0e7490;color:#ecfeff;text-decoration:none;"><strong>ZATAZ</strong> — Leocare piraté : les données d’assurés dérobées</a>
+    <a href="https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/" style="display:block;padding:10px 14px;border-radius:8px;background:#0e7490;color:#ecfeff;text-decoration:none;"><strong>ZATAZ</strong> — Jacquie et Michel : deux fuites affichées !</a>
+    <a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/" style="display:block;padding:10px 14px;border-radius:8px;background:#1d4ed8;color:#eff6ff;text-decoration:none;"><strong>SecurityWeek</strong> — Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a>
+    <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/" style="display:block;padding:10px 14px;border-radius:8px;background:#1d4ed8;color:#eff6ff;text-decoration:none;"><strong>SecurityWeek</strong> — Russian Jailed in US for Role in ICS Hacking Spree</a>
+    <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" style="display:block;padding:10px 14px;border-radius:8px;background:#5b21b6;color:#f5f3ff;text-decoration:none;"><strong>The Hacker News</strong> — Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a>
+    <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" style="display:block;padding:10px 14px;border-radius:8px;background:#5b21b6;color:#f5f3ff;text-decoration:none;"><strong>The Hacker News</strong> — Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</a>
+    <a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html" style="display:block;padding:10px 14px;border-radius:8px;background:#0369a1;color:#f0f9ff;text-decoration:none;"><strong>Schneier on Security</strong> — Friday Squid Blogging: Two Hours of Squid</a>
+    <a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption" style="display:block;padding:10px 14px;border-radius:8px;background:#4338ca;color:#eef2ff;text-decoration:none;"><strong>Dark Reading</strong> — Hackers Hit 2 Polish Energy Companies, Cause Disruption</a>
+    <a href="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack" style="display:block;padding:10px 14px;border-radius:8px;background:#4338ca;color:#eef2ff;text-decoration:none;"><strong>Dark Reading</strong> — Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</a>
+    <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/" style="display:block;padding:10px 14px;border-radius:8px;background:#0284c7;color:#f0f9ff;text-decoration:none;"><strong>Microsoft Security</strong> — Accelerating the transition to stronger cryptography</a>
+    <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/" style="display:block;padding:10px 14px;border-radius:8px;background:#0284c7;color:#f0f9ff;text-decoration:none;"><strong>Microsoft Security</strong> — MDASH helps teams strengthen cryptography in source code</a>
+    <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200" style="display:block;padding:10px 14px;border-radius:8px;background:#6d28d9;color:#f5f3ff;text-decoration:none;"><strong>MSRC</strong> — Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome</a>
+    <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201" style="display:block;padding:10px 14px;border-radius:8px;background:#6d28d9;color:#f5f3ff;text-decoration:none;"><strong>MSRC</strong> — Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome</a>
+  </div>
+  <p style="margin:12px 0 0;font-size:12px;color:#a5b4fc;">Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 04:35 UTC</p>
+</section>
+<!-- CYBER-NEWS:END -->
 
 
 
