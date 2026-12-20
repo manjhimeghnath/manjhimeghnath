@@ -35,7 +35,7 @@
 
 
 
-
+<img width="1381" height="768" alt="console" src="https://github.com/user-attachments/assets/2811af86-8e70-4473-8737-26ed18c97106" />
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&color=0:0B0F19,48:00E5FF,52:7C3AED,100:0B0F19&height=6&section=header" width="100%" alt="AI Security Divider" />
