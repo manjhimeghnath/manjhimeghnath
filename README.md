@@ -27,54 +27,7 @@
 <sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 04:35 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
-<!-- CYBER-NEWS:START -->
-![Live Cybersecurity Threat Feed](./cyber-ticker.svg)
 
-| Source | Headline |
-| :--- | :--- |
-| **BleepingComputer** | [![AI Threat](https://img.shields.io/badge/INTEL-Fake%20fixes%20in%20OpenAI%20Codex%2C%20Claude%20Code%20GitHub%20Issues%20push%20malware-1E1B4B?style=flat-square&labelColor=4C1D95)](https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/) |
-| **BleepingComputer** | [![Breach](https://img.shields.io/badge/INTEL-Konami%20breach%20impacts%20up%20to%202.24M%20accounts%20\(2003\)--1E1B4B?style=flat-square&labelColor=312E81)](https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/) |
-| **ZATAZ** | [![Leak](https://img.shields.io/badge/INTEL-Leocare%20pirat%C3%A9%20%3A%20donn%C3%A9es%20d%E2%80%99assur%C3%A9s%20d%C3%A9rob%C3%A9es-0F172A?style=flat-square&labelColor=0E7490)](https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/) |
-| **ZATAZ** | [![Leak](https://img.shields.io/badge/INTEL-Jacquie%20et%20Michel%20%3A%20deux%20fuites%20affich%C3%A9es-0F172A?style=flat-square&labelColor=0E7490)](https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/) |
-| **SecurityWeek** | [![Exploit](https://img.shields.io/badge/INTEL-Fresh%20Acronis%20cPanel%20Backup%20Plugin%20Flaws%20Exploited-111827?style=flat-square&labelColor=1D4ED8)](https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/) |
-| **SecurityWeek** | [![ICS](https://img.shields.io/badge/INTEL-Russian%20Jailed%20in%20US%20for%20ICS%20Hacking%20Spree-111827?style=flat-square&labelColor=1D4ED8)](https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/) |
-| **The Hacker News** | [![Kernel](https://img.shields.io/badge/INTEL-Google%20Linux%20Kernel%20Flaw%20Without%20Multipath%20TCP-13112C?style=flat-square&labelColor=6D28D9)](https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html) |
-| **The Hacker News** | [![Mobile](https://img.shields.io/badge/INTEL-Five%20Fake%20Meta%20Muse%20Apps%20Hijack%20Facebook%202FA-13112C?style=flat-square&labelColor=6D28D9)](https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html) |
-| **Schneier on Security** | [![Essay](https://img.shields.io/badge/INTEL-Friday%20Squid%20Blogging%3A%20Two%20Hours%20of%20Squid-0B132B?style=flat-square&labelColor=0369A1)](https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html) |
-| **Dark Reading** | [![Infra](https://img.shields.io/badge/INTEL-Hackers%20Hit%202%20Polish%20Energy%20Companies-17153B?style=flat-square&labelColor=4338CA)](https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption) |
-| **Dark Reading** | [![Edge](https://img.shields.io/badge/INTEL-Max--Severity%20Cisco%2C%20Barracuda%20Flaws%20Under%20Attack-17153B?style=flat-square&labelColor=4338CA)](https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack) |
-| **Microsoft Security** | [![Crypto](https://img.shields.io/badge/INTEL-Accelerating%20Transition%20to%20Stronger%20Cryptography-091526?style=flat-square&labelColor=0284C7)](https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/) |
-| **Microsoft Security** | [![Code](https://img.shields.io/badge/INTEL-MDASH%20Strengthens%20Cryptography%20in%20Source%20Code-091526?style=flat-square&labelColor=0284C7)](https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/) |
-| **MSRC** | [![CVE](https://img.shields.io/badge/INTEL-Chromium%20CVE--2026--153200%20Use%20After%20Free-1E1B4B?style=flat-square&labelColor=5B21B6)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
-| **MSRC** | [![CVE](https://img.shields.io/badge/INTEL-Chromium%20CVE--2026--153201%20Auth%20Bypass-1E1B4B?style=flat-square&labelColor=5B21B6)](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201) |
-
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 04:35 UTC</sub>
-<!-- CYBER-NEWS:END -->
-
-
-<!-- CYBER-NEWS:START -->
-<section class="ai-feed" style="background:#0b1021;padding:18px;border-radius:12px;border:1px solid #312e81;font-family:system-ui,sans-serif;">
-  <img src="./cyber-ticker.svg" alt="Live Cybersecurity Threat Feed" style="width:100%;border-radius:8px;margin-bottom:14px;" />
-  <div style="display:grid;gap:8px;">
-    <a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/" style="display:block;padding:10px 14px;border-radius:8px;background:#312e81;color:#eef2ff;text-decoration:none;"><strong>BleepingComputer</strong> — Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware</a>
-    <a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/" style="display:block;padding:10px 14px;border-radius:8px;background:#312e81;color:#eef2ff;text-decoration:none;"><strong>BleepingComputer</strong> — Konami breach impacts up to 2.24 million accounts dating back to 2003</a>
-    <a href="https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/" style="display:block;padding:10px 14px;border-radius:8px;background:#0e7490;color:#ecfeff;text-decoration:none;"><strong>ZATAZ</strong> — Leocare piraté : les données d’assurés dérobées</a>
-    <a href="https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/" style="display:block;padding:10px 14px;border-radius:8px;background:#0e7490;color:#ecfeff;text-decoration:none;"><strong>ZATAZ</strong> — Jacquie et Michel : deux fuites affichées !</a>
-    <a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/" style="display:block;padding:10px 14px;border-radius:8px;background:#1d4ed8;color:#eff6ff;text-decoration:none;"><strong>SecurityWeek</strong> — Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks</a>
-    <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/" style="display:block;padding:10px 14px;border-radius:8px;background:#1d4ed8;color:#eff6ff;text-decoration:none;"><strong>SecurityWeek</strong> — Russian Jailed in US for Role in ICS Hacking Spree</a>
-    <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html" style="display:block;padding:10px 14px;border-radius:8px;background:#5b21b6;color:#f5f3ff;text-decoration:none;"><strong>The Hacker News</strong> — Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP</a>
-    <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html" style="display:block;padding:10px 14px;border-radius:8px;background:#5b21b6;color:#f5f3ff;text-decoration:none;"><strong>The Hacker News</strong> — Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA</a>
-    <a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html" style="display:block;padding:10px 14px;border-radius:8px;background:#0369a1;color:#f0f9ff;text-decoration:none;"><strong>Schneier on Security</strong> — Friday Squid Blogging: Two Hours of Squid</a>
-    <a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption" style="display:block;padding:10px 14px;border-radius:8px;background:#4338ca;color:#eef2ff;text-decoration:none;"><strong>Dark Reading</strong> — Hackers Hit 2 Polish Energy Companies, Cause Disruption</a>
-    <a href="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack" style="display:block;padding:10px 14px;border-radius:8px;background:#4338ca;color:#eef2ff;text-decoration:none;"><strong>Dark Reading</strong> — Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack</a>
-    <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/" style="display:block;padding:10px 14px;border-radius:8px;background:#0284c7;color:#f0f9ff;text-decoration:none;"><strong>Microsoft Security</strong> — Accelerating the transition to stronger cryptography</a>
-    <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/" style="display:block;padding:10px 14px;border-radius:8px;background:#0284c7;color:#f0f9ff;text-decoration:none;"><strong>Microsoft Security</strong> — MDASH helps teams strengthen cryptography in source code</a>
-    <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200" style="display:block;padding:10px 14px;border-radius:8px;background:#6d28d9;color:#f5f3ff;text-decoration:none;"><strong>MSRC</strong> — Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome</a>
-    <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201" style="display:block;padding:10px 14px;border-radius:8px;background:#6d28d9;color:#f5f3ff;text-decoration:none;"><strong>MSRC</strong> — Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome</a>
-  </div>
-  <p style="margin:12px 0 0;font-size:12px;color:#a5b4fc;">Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 04:35 UTC</p>
-</section>
-<!-- CYBER-NEWS:END -->
 
 
 
