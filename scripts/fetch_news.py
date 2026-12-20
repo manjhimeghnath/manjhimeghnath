@@ -1,160 +1,125 @@
 import html
+import os
 import re
 from datetime import datetime, timezone
+from pathlib import Path
+
 import feedparser
 
-# Replace or add your exact 15 RSS feed URLs here
+README_PATH = Path("README.md")
+SVG_DIR = Path("assets/cyber-pills")
+START_MARKER = "<!-- CYBER-NEWS:START -->"
+END_MARKER = "<!-- CYBER-NEWS:END -->"
+MAX_ITEMS = 15
+
+# Solid AI / Neural SOC palette (label_bg, headline_bg, accent_text)
+SOURCE_STYLES = {
+    "BleepingComputer":     ("#4C1D95", "#1E1B4B", "#DDD6FE"),
+    "ZATAZ":                ("#0E7490", "#0F172A", "#CFFAFE"),
+    "SecurityWeek":         ("#1D4ED8", "#111827", "#DBEAFE"),
+    "The Hacker News":      ("#6D28D9", "#13112C", "#EDE9FE"),
+    "Schneier on Security": ("#0369A1", "#0B132B", "#E0F2FE"),
+    "Dark Reading":         ("#4338CA", "#17153B", "#E0E7FF"),
+    "Microsoft Security":   ("#0284C7", "#091526", "#E0F2FE"),
+    "MSRC":                 ("#5B21B6", "#1E1B4B", "#EDE9FE"),
+}
+DEFAULT_STYLE = ("#312E81", "#0F172A", "#E0E7FF")
+
 FEEDS = [
-    ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews"),
-    ("BleepingComputer", "https://www.bleepingcomputer.com/feed/"),
-    ("Krebs on Security", "https://krebsonsecurity.com/feed/"),
-    ("CISA Advisories", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
-    ("MSRC", "https://api.msrc.microsoft.com/update-guide/rss"),
-    ("Microsoft Security", "https://www.microsoft.com/en-us/security/blog/feed/"),
-    ("NIST NVD", "https://nvd.nist.gov/feeds/xml/cve/misc/nvd-rss.xml"),
-    ("CERT-FR", "https://www.cert.ssi.gouv.fr/feed/"),
-    ("ENISA", "https://www.enisa.europa.eu/news/enisa-news/RSS"),
-    ("ZATAZ", "https://www.zataz.com/feed/"),
-    ("LeMagIT Secu", "https://www.lemagit.fr/rss/Securite.xml"),
-    ("SANS ISC", "https://isc.sans.edu/rssfeed.xml"),
-    ("Schneier on Security", "https://www.schneier.com/feed/atom/"),
-    ("Dark Reading", "https://www.darkreading.com/rss.xml"),
-    ("SecurityWeek", "https://feeds.feedburner.com/securityweek"),
+    ("BleepingComputer", "https://www.bleepingcomputer.com/feed/", 2),
+    ("ZATAZ", "https://www.zataz.com/feed/", 2),
+    ("SecurityWeek", "https://www.securityweek.com/feed/", 2),
+    ("The Hacker News", "https://feeds.feedburner.com/TheHackersNews", 2),
+    ("Schneier on Security", "https://www.schneier.com/feed/atom/", 1),
+    ("Dark Reading", "https://www.darkreading.com/rss.xml", 2),
+    ("Microsoft Security", "https://www.microsoft.com/en-us/security/blog/feed/", 2),
+    ("MSRC", "https://api.msrc.microsoft.com/update-guide/rss", 2),
 ]
 
-MAX_HEADLINES = 15
-SVG_PATH = "cyber-ticker.svg"
-README_PATH = "README.md"
 
-
-def clean_text(text: str) -> str:
-    text = re.sub(r"<[^>]+>", "", text or "")
+def truncate(text: str, max_len: int = 86) -> str:
     text = re.sub(r"\s+", " ", text).strip()
-    return text
+    return text if len(text) <= max_len else text[: max_len - 1].rstrip() + "…"
 
 
-def fetch_latest():
-    items = []
-    for source, url in FEEDS:
-        try:
-            parsed = feedparser.parse(url)
-            for entry in parsed.entries[:2]:  # take top 2 per source
-                title = clean_text(entry.get("title", ""))
-                link = entry.get("link", "")
-                if not title or not link:
-                    continue
-                pub = entry.get("published_parsed") or entry.get("updated_parsed")
-                ts = datetime(*pub[:6], tzinfo=timezone.utc).timestamp() if pub else 0
-                items.append({"source": source, "title": title, "link": link, "ts": ts})
-        except Exception as e:
-            print(f"Skipping {source}: {e}")
+def render_pill_svg(source: str, title: str, label_bg: str, body_bg: str, label_fg: str) -> str:
+    safe_source = html.escape(source)
+    safe_title = html.escape(truncate(title))
 
-    # Sort newest first and keep top MAX_HEADLINES
-    items.sort(key=lambda x: x["ts"], reverse=True)
-    return items[:MAX_HEADLINES]
+    # Estimate widths using average glyph metrics so pills never clip
+    label_w = max(125, int(len(source) * 7.6) + 28)
+    body_w = max(480, int(len(truncate(title)) * 7.1) + 32)
+    total_w = label_w + body_w
+    height = 30
+
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{height}" viewBox="0 0 {total_w} {height}" role="img" aria-label="{safe_source}: {safe_title}">
+  <rect x="0" y="0" width="{total_w}" height="{height}" rx="6" fill="{body_bg}"/>
+  <rect x="0" y="0" width="{label_w}" height="{height}" rx="6" fill="{label_bg}"/>
+  <rect x="{label_w - 6}" y="0" width="6" height="{height}" fill="{label_bg}"/>
+  <text x="{label_w / 2:.1f}" y="19.5" fill="{label_fg}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">{safe_source}</text>
+  <text x="{label_w + 14}" y="19.5" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">{safe_title}</text>
+</svg>'''
 
 
-def generate_svg(items):
-    count = len(items)
-    if count == 0:
-        return
-    duration_per_item = 4  # seconds per headline
-    total_duration = count * duration_per_item
-
-    text_blocks = []
-    for i, item in enumerate(items):
-        delay = i * duration_per_item
-        short_title = item["title"]
-        if len(short_title) > 85:
-            short_title = short_title[:82] + "..."
-        safe_source = html.escape(item["source"].upper())
-        safe_title = html.escape(short_title)
-
-        text_blocks.append(f"""
-        <g class="slide" style="animation-delay: {delay}s;">
-          <text x="155" y="42" fill="#38bdf8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" font-weight="700">[{safe_source}]</text>
-          <text x="155" y="64" fill="#f8fafc" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif" font-size="14" font-weight="600">{safe_title}</text>
-        </g>""")
-
-    pct_in = round((0.4 / total_duration) * 100, 2)
-    pct_hold = round(((duration_per_item - 0.5) / total_duration) * 100, 2)
-    pct_out = round((duration_per_item / total_duration) * 100, 2)
-
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="840" height="86" viewBox="0 0 840 86">
-  <defs>
-    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#0f172a"/>
-      <stop offset="100%" stop-color="#1e293b"/>
-    </linearGradient>
-    <style>
-      .pulse {{
-        animation: pulse 1.5s infinite;
-      }}
-      @keyframes pulse {{
-        0%, 100% {{ opacity: 1; }}
-        50% {{ opacity: 0.25; }}
-      }}
-      .slide {{
-        opacity: 0;
-        animation: cycle {total_duration}s infinite;
-      }}
-      @keyframes cycle {{
-        0% {{ opacity: 0; transform: translateY(8px); }}
-        {pct_in}% {{ opacity: 1; transform: translateY(0); }}
-        {pct_hold}% {{ opacity: 1; transform: translateY(0); }}
-        {pct_out}% {{ opacity: 0; transform: translateY(-8px); }}
-        100% {{ opacity: 0; }}
-      }}
-    </style>
-  </defs>
-
-  <rect width="840" height="86" rx="10" fill="url(#bg)" stroke="#334155" stroke-width="1.5"/>
-  
-  <!-- Left Badge -->
-  <rect x="14" y="18" width="122" height="50" rx="6" fill="#0b1120" stroke="#ef4444" stroke-width="1"/>
-  <circle cx="30" cy="43" r="5" fill="#ef4444" class="pulse"/>
-  <text x="42" y="39" fill="#ef4444" font-family="ui-monospace, monospace" font-size="11" font-weight="800">LIVE INTEL</text>
-  <text x="42" y="54" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="9">15 FEEDS SYNC</text>
-
-  <!-- Rotating Headlines -->
-  {''.join(text_blocks)}
-</svg>"""
-
-    with open(SVG_PATH, "w", encoding="utf-8") as f:
-        f.write(svg)
+def fetch_items() -> list[tuple[str, str, str]]:
+    items: list[tuple[str, str, str]] = []
+    for source, url, limit in FEEDS:
+        parsed = feedparser.parse(url)
+        for entry in parsed.entries[:limit]:
+            title = entry.get("title", "").strip()
+            link = entry.get("link", "").strip()
+            if title and link:
+                items.append((source, title, link))
+        if len(items) >= MAX_ITEMS:
+            break
+    return items[:MAX_ITEMS]
 
 
-def update_readme(items):
-    with open(README_PATH, "r", encoding="utf-8") as f:
-        content = f.read()
+def main() -> None:
+    SVG_DIR.mkdir(parents=True, exist_ok=True)
+    # Remove stale SVGs from prior runs
+    for old_svg in SVG_DIR.glob("pill-*.svg"):
+        old_svg.unlink()
 
-    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    lines = [
-        f"<!-- CYBER-NEWS:START -->",
-        f"![Live Cybersecurity Threat Feed](./{SVG_PATH})",
+    items = fetch_items()
+    if not items:
+        raise RuntimeError("No cybersecurity feed items fetched; aborting README update.")
+
+    rows = [
+        "![Live Cybersecurity Threat Feed](./cyber-ticker.svg)",
         "",
-        "| Source | Headline |",
+        "| Source | Live Headline |",
         "| :--- | :--- |",
     ]
-    for item in items:
-        safe_title = item["title"].replace("|", "\\|")
-        lines.append(f"| **{item['source']}** | [{safe_title}]({item['link']}) |")
 
-    lines.append(f"\n<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: {now_utc}</sub>")
-    lines.append("<!-- CYBER-NEWS:END -->")
+    for idx, (source, title, link) in enumerate(items, start=1):
+        label_bg, body_bg, label_fg = SOURCE_STYLES.get(source, DEFAULT_STYLE)
+        svg_path = SVG_DIR / f"pill-{idx:02d}.svg"
+        svg_path.write_text(
+            render_pill_svg(source, title, label_bg, body_bg, label_fg),
+            encoding="utf-8",
+        )
+        alt_text = title.replace("[", "").replace("]", "")
+        rows.append(f"| **{source}** | [![{alt_text}](./{svg_path.as_posix()})]({link}) |")
 
-    block = "\n".join(lines)
-    pattern = r"<!-- CYBER-NEWS:START -->.*?<!-- CYBER-NEWS:END -->"
-    if re.search(pattern, content, flags=re.DOTALL):
-        new_content = re.sub(pattern, block, content, flags=re.DOTALL)
-    else:
-        new_content = content + "\n\n" + block + "\n"
+    now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
+    rows.append("")
+    rows.append(f"<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: {now_utc}</sub>")
 
-    with open(README_PATH, "w", encoding="utf-8") as f:
-        f.write(new_content)
+    new_section = "\n".join(rows)
+    readme_text = README_PATH.read_text(encoding="utf-8")
+
+    pattern = re.compile(
+        rf"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",
+        re.DOTALL,
+    )
+    if not pattern.search(readme_text):
+        raise ValueError(f"Could not find {START_MARKER} ... {END_MARKER} in {README_PATH}")
+
+    updated = pattern.sub(f"{START_MARKER}\n{new_section}\n{END_MARKER}", readme_text)
+    README_PATH.write_text(updated, encoding="utf-8")
+    print(f"Updated {len(items)} AI-themed SVG pills in {README_PATH}")
 
 
 if __name__ == "__main__":
-    latest = fetch_latest()
-    generate_svg(latest)
-    update_readme(latest)
+    main()
