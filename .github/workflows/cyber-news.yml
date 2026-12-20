@@ -34,10 +34,16 @@ jobs:
           FROM_EXISTING: ${{ inputs.from_existing }}
         run: |
           if [ "$FROM_EXISTING" = "true" ]; then
-            python scripts/update_cyber_news.py --file README.md --svg-dir assets/cyber-pills --from-existing
+            python scripts/update_cyber_news.py --file README.md --svg-dir assets/cyber-pills --banner cyber-ticker.svg --from-existing
           else
-            python scripts/update_cyber_news.py --file README.md --svg-dir assets/cyber-pills
+            python scripts/update_cyber_news.py --file README.md --svg-dir assets/cyber-pills --banner cyber-ticker.svg
           fi
+
+      - name: Verify all 15 SVGs exist and are non-empty
+        run: |
+          for i in $(seq -w 1 15); do
+            test -s "assets/cyber-pills/pill-${i}.svg"
+          done
 
       - name: Commit and push updates
         run: |
