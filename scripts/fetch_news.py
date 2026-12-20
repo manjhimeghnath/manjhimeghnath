@@ -1,18 +1,16 @@
+import argparse
 import html
-import os
 import re
 from datetime import datetime, timezone
 from pathlib import Path
 
 import feedparser
 
-README_PATH = Path("README.md")
-SVG_DIR = Path("assets/cyber-pills")
 START_MARKER = "<!-- CYBER-NEWS:START -->"
 END_MARKER = "<!-- CYBER-NEWS:END -->"
 MAX_ITEMS = 15
 
-# Solid AI / Neural SOC palette (label_bg, headline_bg, accent_text)
+# Solid AI / Neural SOC palette: (label_bg, body_bg, label_fg)
 SOURCE_STYLES = {
     "BleepingComputer":     ("#4C1D95", "#1E1B4B", "#DDD6FE"),
     "ZATAZ":                ("#0E7490", "#0F172A", "#CFFAFE"),
@@ -36,53 +34,86 @@ FEEDS = [
     ("MSRC", "https://api.msrc.microsoft.com/update-guide/rss", 2),
 ]
 
+
 def truncate(text: str, max_len: int = 86) -> str:
-    text = re.sub(r"\s+", " ", text).strip()
-    return text if len(text) <= max_len else text[: max_len - 1].rstrip() + "…"
+    cleaned = re.sub(r"\s+", " ", html.unescape(text)).strip()
+    if len(cleaned) <= max_len:
+        return cleaned
+    return cleaned[: max_len - 1].rstrip() + "…"
 
 
 def render_pill_svg(source: str, title: str, label_bg: str, body_bg: str, label_fg: str) -> str:
     safe_source = html.escape(source)
-    safe_title = html.escape(truncate(title))
+    short_title = truncate(title)
+    safe_title = html.escape(short_title)
 
-    # Estimate widths using average glyph metrics so pills never clip
     label_w = max(125, int(len(source) * 7.6) + 28)
-    body_w = max(480, int(len(truncate(title)) * 7.1) + 32)
+    body_w = max(480, int(len(short_title) * 7.1) + 32)
     total_w = label_w + body_w
     height = 30
 
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{height}" viewBox="0 0 {total_w} {height}" role="img" aria-label="{safe_source}: {safe_title}">
-  <rect x="0" y="0" width="{total_w}" height="{height}" rx="6" fill="{body_bg}"/>
-  <rect x="0" y="0" width="{label_w}" height="{height}" rx="6" fill="{label_bg}"/>
-  <rect x="{label_w - 6}" y="0" width="6" height="{height}" fill="{label_bg}"/>
-  <text x="{label_w / 2:.1f}" y="19.5" fill="{label_fg}" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="11.5" font-weight="700" text-anchor="middle">{safe_source}</text>
-  <text x="{label_w + 14}" y="19.5" fill="#F8FAFC" font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" font-size="12" font-weight="500">{safe_title}</text>
-</svg>'''
+    return (
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{total_w}" height="{height}" '
+        f'viewBox="0 0 {total_w} {height}" role="img" aria-label="{safe_source}: {safe_title}">\n'
+        f'  <rect x="0" y="0" width="{total_w}" height="{height}" rx="6" fill="{body_bg}"/>\n'
+        f'  <rect x="0" y="0" width="{label_w}" height="{height}" rx="6" fill="{label_bg}"/>\n'
+        f'  <rect x="{label_w - 6}" y="0" width="6" height="{height}" fill="{label_bg}"/>\n'
+        f'  <text x="{label_w / 2:.1f}" y="19.5" fill="{label_fg}" '
+        f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
+        f'font-size="11.5" font-weight="700" text-anchor="middle">{safe_source}</text>\n'
+        f'  <text x="{label_w + 14}" y="19.5" fill="#F8FAFC" '
+        f'font-family="-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif" '
+        f'font-size="12" font-weight="500">{safe_title}</text>\n'
+        f"</svg>"
+    )
 
-def fetch_items() -> list[tuple[str, str, str]]:
+
+def extract_existing_items(markdown_text: str) -> list[tuple[str, str, str]]:
+    block_match = re.search(
+        rf"{re.escape(START_MARKER)}(.*?){re.escape(END_MARKER)}",
+        markdown_text,
+        flags=re.DOTALL,
+    )
+    if not block_match:
+        raise ValueError(f"Markers {START_MARKER} ... {END_MARKER} not found.")
+
+    block = block_match.group(1)
+    items: list[tuple[str, str, str]] = []
+
+    for line in block.splitlines():
+        row_match = re.match(
+            r"^\|\s*\*\*(.+?)\*\*\s*\|\s*\[(.+?)\]\((https?://[^)\s]+)\)\s*\|$",
+            line.strip(),
+        )
+        if row_match:
+            source, title, link = row_match.groups()
+            items.append((source.strip(), title.strip(), link.strip()))
+
+    if not items:
+        raise RuntimeError("No existing Markdown table rows found inside CYBER-NEWS markers.")
+    return items[:MAX_ITEMS]
+
+
+def fetch_rss_items() -> list[tuple[str, str, str]]:
     items: list[tuple[str, str, str]] = []
     for source, url, limit in FEEDS:
         parsed = feedparser.parse(url)
         for entry in parsed.entries[:limit]:
-            title = entry.get("title", "").strip()
-            link = entry.get("link", "").strip()
+            title = str(entry.get("title", "")).strip()
+            link = str(entry.get("link", "")).strip()
             if title and link:
                 items.append((source, title, link))
         if len(items) >= MAX_ITEMS:
             break
     return items[:MAX_ITEMS]
 
-def main() -> None:
-    SVG_DIR.mkdir(parents=True, exist_ok=True)
-    # Remove stale SVGs from prior runs
-    for old_svg in SVG_DIR.glob("pill-*.svg"):
+
+def build_section(items: list[tuple[str, str, str]], svg_dir: Path, source_note: str) -> str:
+    svg_dir.mkdir(parents=True, exist_ok=True)
+    for old_svg in svg_dir.glob("pill-*.svg"):
         old_svg.unlink()
 
-    items = fetch_items()
-    if not items:
-        raise RuntimeError("No cybersecurity feed items fetched; aborting README update.")
-
-    rows = [
+    lines = [
         "![Live Cybersecurity Threat Feed](./cyber-ticker.svg)",
         "",
         "| Source | Live Headline |",
@@ -91,31 +122,59 @@ def main() -> None:
 
     for idx, (source, title, link) in enumerate(items, start=1):
         label_bg, body_bg, label_fg = SOURCE_STYLES.get(source, DEFAULT_STYLE)
-        svg_path = SVG_DIR / f"pill-{idx:02d}.svg"
+        svg_path = svg_dir / f"pill-{idx:02d}.svg"
         svg_path.write_text(
             render_pill_svg(source, title, label_bg, body_bg, label_fg),
             encoding="utf-8",
         )
-        alt_text = title.replace("[", "").replace("]", "")
-        rows.append(f"| **{source}** | [![{alt_text}](./{svg_path.as_posix()})]({link}) |")
+        safe_alt = title.replace("[", "").replace("]", "")
+        rel_svg = f"./{svg_path.as_posix()}"
+        lines.append(f"| **{source}** | [![{safe_alt}]({rel_svg})]({link}) |")
 
     now_utc = datetime.now(timezone.utc).strftime("%Y-%m-%d %H:%M UTC")
-    rows.append("")
-    rows.append(f"<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: {now_utc}</sub>")
+    lines.extend(
+        [
+            "",
+            f"<sub>Auto-updated every 3 hours via GitHub Actions • {source_note} • Last sync: {now_utc}</sub>",
+        ]
+    )
+    return "\n".join(lines)
 
-    new_section = "\n".join(rows)
-    readme_text = README_PATH.read_text(encoding="utf-8")
 
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Update CYBER-NEWS section with AI-themed SVG pills.")
+    parser.add_argument("--file", default="README.md", help="Target Markdown file path.")
+    parser.add_argument("--svg-dir", default="assets/cyber-pills", help="Output directory for SVG pills.")
+    parser.add_argument(
+        "--from-existing",
+        action="store_true",
+        help="Decorate the existing URLs already inside the Markdown block instead of fetching RSS.",
+    )
+    args = parser.parse_args()
+
+    md_path = Path(args.file)
+    svg_dir = Path(args.svg_dir)
+    original_text = md_path.read_text(encoding="utf-8")
+
+    if args.from_existing:
+        items = extract_existing_items(original_text)
+        source_note = "Migrated from existing feeds"
+    else:
+        items = fetch_rss_items()
+        source_note = "RSS sync"
+
+    new_section = build_section(items, svg_dir, source_note)
     pattern = re.compile(
         rf"{re.escape(START_MARKER)}.*?{re.escape(END_MARKER)}",
-        re.DOTALL,
+        flags=re.DOTALL,
     )
-    if not pattern.search(readme_text):
-        raise ValueError(f"Could not find {START_MARKER} ... {END_MARKER} in {README_PATH}")
+    if not pattern.search(original_text):
+        raise ValueError(f"Could not find {START_MARKER} ... {END_MARKER} in {md_path}")
 
-    updated = pattern.sub(f"{START_MARKER}\n{new_section}\n{END_MARKER}", readme_text)
-    README_PATH.write_text(updated, encoding="utf-8")
-    print(f"Updated {len(items)} AI-themed SVG pills in {README_PATH}")
+    updated_text = pattern.sub(f"{START_MARKER}\n{new_section}\n{END_MARKER}", original_text)
+    md_path.write_text(updated_text, encoding="utf-8")
+    print(f"Updated {len(items)} pills in {md_path} ({source_note}).")
+
 
 if __name__ == "__main__":
     main()
