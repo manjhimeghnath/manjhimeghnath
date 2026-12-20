@@ -24,7 +24,7 @@
 | **MSRC** | [Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200) |
 | **MSRC** | [Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome](https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201) |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-19 21:05 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-20 04:35 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 
