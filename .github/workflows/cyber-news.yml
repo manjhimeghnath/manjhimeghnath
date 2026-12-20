@@ -43,11 +43,7 @@ jobs:
           GITHUB_RUN_ID: ${{ github.run_id }}
         run: |
           set -euo pipefail
-          if [ ! -f scripts/update_cyber_readme.py ]; then
-            echo "::error::Missing scripts/update_cyber_readme.py"
-            exit 1
-          fi
-          python -u scripts/update_cyber_readme.py
+          python -u scripts/fetch_news.py
 
       - name: Verify generated SVG pills
         run: |
