@@ -4,27 +4,27 @@
 
 # 🚨 Live Cybersecurity Threat Intelligence
 <!-- CYBER-NEWS:START -->
-![Live Cybersecurity Threat Feed](./cyber-ticker.svg?v=51873816988)
+![Live Cybersecurity Threat Feed](./cyber-ticker.svg?v=51927982009)
 
 | Source | Live Headline |
 | :--- | :--- |
-| **BleepingComputer** | <a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"><img src="./assets/cyber-pills/pill-01.svg?v=51873816988" alt="Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware" height="28" /></a> |
-| **BleepingComputer** | <a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"><img src="./assets/cyber-pills/pill-02.svg?v=51873816988" alt="Konami breach impacts up to 2.24 million accounts dating back to 2003" height="28" /></a> |
-| **ZATAZ** | <a href="https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"><img src="./assets/cyber-pills/pill-03.svg?v=51873816988" alt="Leocare piraté : les données d'assurés dérobées" height="28" /></a> |
-| **ZATAZ** | <a href="https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/"><img src="./assets/cyber-pills/pill-04.svg?v=51873816988" alt="Jacquie et Michel : deux fuites affichées" height="28" /></a> |
-| **SecurityWeek** | <a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"><img src="./assets/cyber-pills/pill-05.svg?v=51873816988" alt="Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks" height="28" /></a> |
-| **SecurityWeek** | <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"><img src="./assets/cyber-pills/pill-06.svg?v=51873816988" alt="Russian Jailed in US for Role in ICS Hacking Spree" height="28" /></a> |
-| **The Hacker News** | <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"><img src="./assets/cyber-pills/pill-07.svg?v=51873816988" alt="Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP" height="28" /></a> |
-| **The Hacker News** | <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"><img src="./assets/cyber-pills/pill-08.svg?v=51873816988" alt="Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA" height="28" /></a> |
-| **Schneier on Security** | <a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"><img src="./assets/cyber-pills/pill-09.svg?v=51873816988" alt="Friday Squid Blogging: Two Hours of Squid" height="28" /></a> |
-| **Dark Reading** | <a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"><img src="./assets/cyber-pills/pill-10.svg?v=51873816988" alt="Hackers Hit 2 Polish Energy Companies, Cause Disruption" height="28" /></a> |
-| **Dark Reading** | <a href="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"><img src="./assets/cyber-pills/pill-11.svg?v=51873816988" alt="Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack" height="28" /></a> |
-| **Microsoft Security** | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"><img src="./assets/cyber-pills/pill-12.svg?v=51873816988" alt="Accelerating the transition to stronger cryptography" height="28" /></a> |
-| **Microsoft Security** | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"><img src="./assets/cyber-pills/pill-13.svg?v=51873816988" alt="MDASH helps teams strengthen cryptography in source code" height="28" /></a> |
-| **MSRC** | <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200"><img src="./assets/cyber-pills/pill-14.svg?v=51873816988" alt="Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome" height="28" /></a> |
-| **MSRC** | <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201"><img src="./assets/cyber-pills/pill-15.svg?v=51873816988" alt="Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome" height="28" /></a> |
+| **BleepingComputer** | <a href="https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/"><img src="./assets/cyber-pills/pill-01.svg?v=51927982009" alt="Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware" height="28" /></a> |
+| **BleepingComputer** | <a href="https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/"><img src="./assets/cyber-pills/pill-02.svg?v=51927982009" alt="Konami breach impacts up to 2.24 million accounts dating back to 2003" height="28" /></a> |
+| **ZATAZ** | <a href="https://www.zataz.com/leocare-pirate-les-donnees-dassures-derobees/"><img src="./assets/cyber-pills/pill-03.svg?v=51927982009" alt="Leocare piraté : les données d'assurés dérobées" height="28" /></a> |
+| **ZATAZ** | <a href="https://www.zataz.com/jacquie-et-michel-deux-fuites-affichees/"><img src="./assets/cyber-pills/pill-04.svg?v=51927982009" alt="Jacquie et Michel : deux fuites affichées" height="28" /></a> |
+| **SecurityWeek** | <a href="https://www.securityweek.com/fresh-acronis-cpanel-backup-plugin-flaws-exploited-in-attacks/"><img src="./assets/cyber-pills/pill-05.svg?v=51927982009" alt="Fresh Acronis cPanel Backup Plugin Flaws Exploited in Attacks" height="28" /></a> |
+| **SecurityWeek** | <a href="https://www.securityweek.com/russian-jailed-in-us-for-role-in-ics-hacking-spree/"><img src="./assets/cyber-pills/pill-06.svg?v=51927982009" alt="Russian Jailed in US for Role in ICS Hacking Spree" height="28" /></a> |
+| **The Hacker News** | <a href="https://thehackernews.com/2026/12/google-finds-new-way-to-trigger.html"><img src="./assets/cyber-pills/pill-07.svg?v=51927982009" alt="Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP" height="28" /></a> |
+| **The Hacker News** | <a href="https://thehackernews.com/2026/12/five-fake-meta-muse-apps-on-apples-app.html"><img src="./assets/cyber-pills/pill-08.svg?v=51927982009" alt="Five Fake Meta Muse Apps on Apple's App Store Hijack Facebook Accounts Despite 2FA" height="28" /></a> |
+| **Schneier on Security** | <a href="https://www.schneier.com/blog/archives/2026/12/friday-squid-blogging-two-hours-of-squid.html"><img src="./assets/cyber-pills/pill-09.svg?v=51927982009" alt="Friday Squid Blogging: Two Hours of Squid" height="28" /></a> |
+| **Dark Reading** | <a href="https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption"><img src="./assets/cyber-pills/pill-10.svg?v=51927982009" alt="Hackers Hit 2 Polish Energy Companies, Cause Disruption" height="28" /></a> |
+| **Dark Reading** | <a href="https://www.darkreading.com/perimeter/max-severity-cisco-barracuda-edge-device-flaws-under-attack"><img src="./assets/cyber-pills/pill-11.svg?v=51927982009" alt="Max-Severity Cisco, Barracuda Edge Device Flaws Under Attack" height="28" /></a> |
+| **Microsoft Security** | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/accelerating-the-transition-to-stronger-cryptography/"><img src="./assets/cyber-pills/pill-12.svg?v=51927982009" alt="Accelerating the transition to stronger cryptography" height="28" /></a> |
+| **Microsoft Security** | <a href="https://www.microsoft.com/en-us/security/blog/2026/12/18/mdash-helps-teams-strengthen-cryptography-in-source-code/"><img src="./assets/cyber-pills/pill-13.svg?v=51927982009" alt="MDASH helps teams strengthen cryptography in source code" height="28" /></a> |
+| **MSRC** | <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153200"><img src="./assets/cyber-pills/pill-14.svg?v=51927982009" alt="Chromium CVE-2026-153200: Use after free in Ruby in Google Chrome" height="28" /></a> |
+| **MSRC** | <a href="https://msrc.microsoft.com/update-guide/vulnerability/CVE-2026-153201"><img src="./assets/cyber-pills/pill-15.svg?v=51927982009" alt="Chromium CVE-2026-153201: Incorrect authorization in Core in Google Chrome" height="28" /></a> |
 
-<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-26 00:54 UTC</sub>
+<sub>Auto-updated every 3 hours via GitHub Actions • Last sync: 2026-12-26 09:25 UTC</sub>
 <!-- CYBER-NEWS:END -->
 
 <p align="center">
